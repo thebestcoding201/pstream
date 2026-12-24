@@ -1,24 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Soccer" tvg-name="Dunbeholden FC vs Arnett Gardens FC" tvg-logo="" group-title="[EXCLUSIVE] FOOTBALL",Dunbeholden FC vs Arnett Gardens FC
-#EXTVLCOPT:http-referrer=https://player.787200.com/
-#EXTVLCOPT:http-origin=https://player.787200.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://live.vivo155.com/live/sd-1-4680589.m3u8?txSecret=e8328a368fcfb31329c1827518ea5a4c&txTime=6B2DA73A
-#EXTINF:-1 tvg-id="Soccer" tvg-name="Molynes United FC vs Chapelton Maroons FC" tvg-logo="" group-title="[EXCLUSIVE] FOOTBALL",Molynes United FC vs Chapelton Maroons FC
-#EXTVLCOPT:http-referrer=https://player.787200.com/
-#EXTVLCOPT:http-origin=https://player.787200.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://live.vivo155.com/live/sd-1-4680592.m3u8?txSecret=2d5e406e907bafb2c7df5b15b45c326e&txTime=6B2DA73A
-#EXTINF:-1 tvg-id="Soccer" tvg-name="Racing United FC vs Mount Pleasant FA" tvg-logo="" group-title="[EXCLUSIVE] FOOTBALL",Racing United FC vs Mount Pleasant FA
-#EXTVLCOPT:http-referrer=https://player.787200.com/
-#EXTVLCOPT:http-origin=https://player.787200.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://live.vivo155.com/live/sd-1-4680590.m3u8?txSecret=9ab22e1a73dd883ab68e1b8ee393df27&txTime=6B2DA73A
-#EXTINF:-1 tvg-id="Soccer" tvg-name="Tru Juice FC vs Montego Bay United" tvg-logo="" group-title="[EXCLUSIVE] FOOTBALL",Tru Juice FC vs Montego Bay United
-#EXTVLCOPT:http-referrer=https://player.787200.com/
-#EXTVLCOPT:http-origin=https://player.787200.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://live.vivo155.com/live/sd-1-4680591.m3u8?txSecret=3374c3c8a5602952a0663cf30ae2563d&txTime=6B2DA73A
+
 
 #EXTINF:-1 tvg-id="other" tvg-name="Barnet vs Leicester City" tvg-logo="" group-title="SOCCER",Barnet vs Leicester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -2673,14 +2654,6 @@ https://chatgpt.hereisman.net/playlist/63384/load-playlist-multi?&.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
-#EXTINF:-1 tvg-id="Jack Paul vs Cedric Doumbe - DAZN PPV HD" tvg-name="Jack Paul vs Cedric Doumbe - DAZN PPV HD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jack%20Paul%20vs%20Cedric%20Doumbe.jpg" group-title="[S3] Boxing",Jack Paul vs Cedric Doumbe - DAZN PPV HD
-https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8
-#EXTINF:-1 tvg-id="Jack Paul vs Cedric Doumbe - SD STREAM" tvg-name="Jack Paul vs Cedric Doumbe - SD STREAM" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jack%20Paul%20vs%20Cedric%20Doumbe.jpg" group-title="[S3] Boxing",Jack Paul vs Cedric Doumbe - SD STREAM
-http://193.47.62.44/hls/LLLL.m3u8
-#EXTINF:-1 tvg-id="Jack Paul vs Cedric Doumbe - SERVER 1 HD" tvg-name="Jack Paul vs Cedric Doumbe - SERVER 1 HD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jack%20Paul%20vs%20Cedric%20Doumbe.jpg" group-title="[S3] Boxing",Jack Paul vs Cedric Doumbe - SERVER 1 HD
-https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8
-#EXTINF:-1 tvg-id="Jack Paul vs Cedric Doumbe - SERVER 2 HD" tvg-name="Jack Paul vs Cedric Doumbe - SERVER 2 HD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jack%20Paul%20vs%20Cedric%20Doumbe.jpg" group-title="[S3] Boxing",Jack Paul vs Cedric Doumbe - SERVER 2 HD
-https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8
 #EXTINF:-1 tvg-id="NFL(American football)" tvg-name="Eagles - Texans - Link 1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football",Eagles - Texans - Link 1
 http://cricfy-tv.net/promo/cricfy-promo.m3u8
 #EXTINF:-1 tvg-id="NCAA Division FBS(American football)" tvg-name="Tulane - Wyoming - SD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="American football",Tulane - Wyoming - SD SERVER
@@ -3698,51 +3671,19 @@ http://193.47.62.41/hls/YYYYAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge2.candyshop.st/live3/box1/index.m3u8?st=YbNl9BIiGkruS86xq2BGyg&e=1798128008
 
-#EXTINF:-1 tvg-id="FIGHTING" tvg-name="Jake Paul vs. Doumbe" tvg-logo="https://ondemand.st/img/x/assets/thumb/64ee6b7317b16f383a151950d538071f-thumbnail.jpg" group-title="FIGHTING",Jake Paul vs. Doumbe - Server 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/dami-feed/9d0c0e078ff7/playlist.m3u8?tk=skWpcrzZYX04sZpcCsMr1w&e=1798152009
 #EXTINF:-1 tvg-id="FIGHTING" tvg-name="Jake Paul vs. Doumbe" tvg-logo="https://ondemand.st/img/x/assets/thumb/64ee6b7317b16f383a151950d538071f-thumbnail.jpg" group-title="FIGHTING",Jake Paul vs. Doumbe - Server 1 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/jake-paul-vs-doumbe-34180_540p/playlist.m3u8?tk=W8tQ1cW90R3ZCMzFyyvnJA&e=1798191609
+https://messi.damitv.st/live-hls/channel/jake-paul-vs-doumbe-34180_540p/playlist.m3u8?tk=0-vGbJSwIf_BJzKaLkeC3w&e=1798198808
 #EXTINF:-1 tvg-id="FIGHTING" tvg-name="Jake Paul vs. Doumbe" tvg-logo="https://ondemand.st/img/x/assets/thumb/64ee6b7317b16f383a151950d538071f-thumbnail.jpg" group-title="FIGHTING",Jake Paul vs. Doumbe - DAZN PPV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/98916a4ffd.m3u8?ct=apFvt9oMUT0mfjXkLP-5OA&e=1798150210
-#EXTINF:-1 tvg-id="NFL" tvg-name="Tulane Green Wave vs Wyoming Cowboys" tvg-logo="https://ondemand.st/img/cards/college-football/401874415.jpg?v=nf2nf" group-title="NFL",Tulane Green Wave vs Wyoming Cowboys - ESPN USA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/3c1c199431.m3u8?ct=apFvt9oMUT0mfjXkLP-5OA&e=1798150210
-#EXTINF:-1 tvg-id="NFL" tvg-name="Tulane Green Wave vs Wyoming Cowboys" tvg-logo="https://ondemand.st/img/cards/college-football/401874415.jpg?v=nf2nf" group-title="NFL",Tulane Green Wave vs Wyoming Cowboys - TSN2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/d25f2e314a.m3u8?ct=apFvt9oMUT0mfjXkLP-5OA&e=1798150210
+https://messi.damitv.st/c/98916a4ffd.m3u8?ct=ywB6_qyuOUxGAnaxqh7-GQ&e=1798157409
 
-#EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Tulane vs Wyoming" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg",Tulane vs Wyoming
+#EXTINF:-1 group-title="SD-FEED-NA" tvg-name="San Diego State vs UNLV" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg",San Diego State vs UNLV
 http://193.47.62.41/hls/MMMMAAAa.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Raja Casablanca vs Wydad AC" tvg-logo="https://pbs.twimg.com/profile_images/1889736088077365248/zRrukSE2_400x400.jpg",Raja Casablanca vs Wydad AC
-http://193.47.62.41/hls/MMMMAAA.m3u8
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Ceramica Cleopatra vs Al Ahly" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg",Ceramica Cleopatra vs Al Ahly
-http://193.47.62.41/hls/MMMMA.m3u8
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Petrojet vs Modern Sport" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg",Petrojet vs Modern Sport
-http://193.47.62.41/hls/MMMMAA.m3u8
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Besiktas vs Eskisehirspor" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg",Besiktas vs Eskisehirspor
-http://193.47.62.41/hls/MMMM.m3u8
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Trabzonspor vs Sebat Spor" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg",Trabzonspor vs Sebat Spor
-http://193.47.62.55/hls/JRRRAAAA.m3u8
+#EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Tulane vs Wyoming" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg",Tulane vs Wyoming
+http://193.47.62.41/hls/MMMMAAAa.m3u8
