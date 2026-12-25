@@ -1,19 +1,29 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Soccer" tvg-name="Ayeyawady United vs Shan United FC" tvg-logo="" group-title="[EXCLUSIVE] FOOTBALL",Ayeyawady United vs Shan United FC
+#EXTINF:-1 tvg-id="Soccer" tvg-name="Al Ittifaq Maqaba vs Aali Club" tvg-logo="" group-title="[EXCLUSIVE] FOOTBALL",Al Ittifaq Maqaba vs Aali Club
 #EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://live.vivo155.com/live/sd-1-4640964.m3u8?txSecret=476d60bff92188ad89d449985c079de0&txTime=6B2E5F36
-#EXTINF:-1 tvg-id="Soccer" tvg-name="East Bengal FC (w) vs Nita Football Academy (w)" tvg-logo="" group-title="[EXCLUSIVE] FOOTBALL",East Bengal FC (w) vs Nita Football Academy (w)
+https://live.vivo155.com/live/sd-1-4674144.m3u8?txSecret=78cc78010e00fa209fd75dc39b3e8d41&txTime=6B2EAA36
+#EXTINF:-1 tvg-id="Soccer" tvg-name="Kawkab Marrakech vs FUS Rabat" tvg-logo="" group-title="[EXCLUSIVE] FOOTBALL",Kawkab Marrakech vs FUS Rabat
 #EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://live.vivo155.com/live/sd-1-4686897.m3u8?txSecret=d94f87ca7d5c3b3306168870643437c3&txTime=6B2E5F36
-#EXTINF:-1 tvg-id="Soccer" tvg-name="PFK Zaqatala vs Shahdagh Samur Gusar" tvg-logo="" group-title="[EXCLUSIVE] FOOTBALL",PFK Zaqatala vs Shahdagh Samur Gusar
+https://live.vivo155.com/live/sd-1-4632920.m3u8?txSecret=740a2d9e52ce13eb1a6d91abb6885998&txTime=6B2EAA36
+#EXTINF:-1 tvg-id="Soccer" tvg-name="Manama Club vs Al Najma Manama" tvg-logo="" group-title="[EXCLUSIVE] FOOTBALL",Manama Club vs Al Najma Manama
 #EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://live.vivo155.com/live/sd-1-4643253.m3u8?txSecret=515e33e054ddb347e8a4a0a83768e97d&txTime=6B2E5F36
+https://live.vivo155.com/live/sd-1-4674145.m3u8?txSecret=9e7a0d6d4f66e1ec9f4e2f811d13453c&txTime=6B2EAA36
+#EXTINF:-1 tvg-id="Soccer" tvg-name="Shabab Al Ahli vs Al Wahda FC" tvg-logo="" group-title="[EXCLUSIVE] FOOTBALL",Shabab Al Ahli vs Al Wahda FC
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-origin=https://player.787200.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+https://live.vivo155.com/live/hd-en-1-4656938.m3u8?txSecret=f9a1d57eb07e36123c8cfb896bcd9c4f&txTime=6B2EAA36
+#EXTINF:-1 tvg-id="Soccer" tvg-name="Shabab Al Ahli vs Al Wahda FC" tvg-logo="" group-title="[EXCLUSIVE] FOOTBALL",Shabab Al Ahli vs Al Wahda FC
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-origin=https://player.787200.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+https://live.vivo155.com/live/sd-1-4656938.m3u8?txSecret=7c8257e38f97b56e10b3e04ccca5909f&txTime=6B2EAA36
 
 #EXTINF:-1 tvg-id="other" tvg-name="Barnet vs Leicester City" tvg-logo="" group-title="SOCCER",Barnet vs Leicester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -175,7 +185,12 @@ https://admin2.formaturamaxi.com.br/f1alt.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/
 https://admin2.formaturamaxi.com.br/flo.m3u8
 
-
+#EXTINF:-1 tvg-id="other" tvg-name="ACA 211" tvg-logo="https://live.cdn.asset.aparatsport.ir/b72fc6ed6d15e46c09a0606135dcd436/preview/AparatSport_small.jpg?10295" group-title="Aparat Sport Live",ACA 211
+https://www.aparatsport.ir/adele/getAparatManifest/2Bx3aae203C2F28/master.m3u8
+#EXTINF:-1 tvg-id="other" tvg-name="ACA 211: محمد هیبتی - پاول گوردیف" tvg-logo="https://live.cdn.asset.aparatsport.ir/98aa6f6cd5a4156c5dc66d296dbb2429/preview/AparatSport3_small.jpg?3926" group-title="Aparat Sport Live",ACA 211: محمد هیبتی - پاول گوردیف
+https://www.aparatsport.ir/adele/getAparatManifest/UG4c03c9521EBFA/master.m3u8
+#EXTINF:-1 tvg-id="other" tvg-name="لیگ حرفه‌ای امارات: شباب الاهلی - الوحده" tvg-logo="https://live.cdn.asset.aparatsport.ir/7a32ffd60c58d09c056ffc441dc9c285/preview/AparatSport4_small.jpg?39715" group-title="Aparat Sport Live",لیگ حرفه‌ای امارات: شباب الاهلی - الوحده
+https://www.aparatsport.ir/adele/getAparatManifest/kRTed48e90CAF4A/master.m3u8
 
 #EXTINF:-1 tvg-id="als-iqsyriac" tvg-name="أربيل - الحشد" tvg-logo="https://alivescore.online/wp-content/uploads/2026/12/8254.webp" group-title="SOCCER - ARABIC",أربيل - الحشد
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -186,21 +201,23 @@ https://imn-live.esite-lab.com/hls/iraqia-syriac.m3u8
 #EXTVLCOPT:http-referrer=https://p2.sami-hd.online/splplayer/iraqi-sports/
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 
+#EXTINF:-1 group-title="Aparat Sport Live",فوتبال - شباب الاهلی دبی مقابل الوحده
+https://www.isport.ir/ws/download/direct/live/stream/690649908.m3u8
 
-
-
+#EXTINF:-1 tvg-id="" tvg-name="پخش بازی شباب الاهلی و الوحده" tvg-logo="https://static.football360.ir/nesta2/media/countries/flags/4x3/19093.png?width=72&q=100" group-title="Aparat Sport Live",پخش بازی شباب الاهلی و الوحده
+https://live.asset.aparatsport.ir/7a32ffd60c58d09c056ffc441dc9c285/livehls/aparatsportlive4_nphrt04.m3u8
 
 #EXTINF:-1 tvg-id="AltitudeSportsHDUS." tvg-name="ALTITUDE SPORTS HD US [S1]" tvg-logo="" group-title="TV",ALTITUDE SPORTS HD US [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Altitude%20Sports%20HD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Altitude%20Sports%20HD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ced8/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWQ4OjE3OTgxOTY3NjAzMDg6Y2RubGl2ZXR2LnR2OjNhNjIyNzgzNTk3N2Q2YmEuNDc0M2YwOTFiYTI3Y2EwNTAzZTZlNjQ0NzFiZWFjOWU4M2I4OWMzMWQzZjhlNTdlNWZlOGRiYmVjNTdkMjA1Yg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ced8/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWQ4OjE3OTgyMjQxMjEwMzI6Y2RubGl2ZXR2LnR2OjdkODJlZGE5OTZjNWIwYzUuNWNmOWRiZjE4MTYyZTFhYTY0M2MwMDQ2YTJmYzA1ODk0YzVkOTAzNzVjNjk1ODkzN2RkNjcwMmM2MzdkZWRhYg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="beINSportsHDUS." tvg-name="BEIN SPORTS HD US [S1]" tvg-logo="" group-title="TV",BEIN SPORTS HD US [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20HD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20HD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceea/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWVhOjE3OTgxOTY3NjA2Nzk6Y2RubGl2ZXR2LnR2OjQ0MjNiNmE0NmMwNDE3YzguMzI5MGVkZDQ4YzhiZmU0YWM4ZGJkNDU4ODMwMzdlMWNiYzQ5N2ZlZmExYTBkNjkyZDQ2MzlhZTEyZDA0YTUzYQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceea/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWVhOjE3OTgyMjQxMjE2Mjc6Y2RubGl2ZXR2LnR2OjVkODQ1MDg3NmJiNDA5MmYuYTk1ODYxYWQxNTRkODRjZWFiYmIyY2I3YWJkMzRhNzI1ZWZmNjkyMTM2NWFiYjlmZGJmMGZiYjExMWJjN2RmYg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-name="BEIN SPORTS USA [S3]" tvg-logo="https://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=360&amp;h=270" group-title="TV",BEIN SPORTS USA [S3]
 https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8
@@ -212,7 +229,7 @@ https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Xtra%20FHD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Xtra%20FHD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceec/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWVjOjE3OTgxOTY3NjA5NTM6Y2RubGl2ZXR2LnR2OjczOWJmYTZlNmQzODE5YzMuZGQ3ZWJhYThjOGM3MDY3NzE2MjE4MTg2YmFkOTQ3ZGRhZDFmNGM1NjVlMTA0OGYzYzAwMmNiNGNhZDc0Yzc0Mw|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceec/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWVjOjE3OTgyMjQxMjIyMTQ6Y2RubGl2ZXR2LnR2OjJiOWI5ZWUzOTM2MmU5MmUuYmJmNzU3ZDhiNDhhMmZlNzIyNjhlODc3ZjZkZTBkMjJkZmVjNGMyMTA4MjBiYzMwMmIxZWNjZDNhMDIwOTMzYQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS SPORTS GOLAZO NETWORK [S3]" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s133691_dark_360w_270h.png" group-title="TV",CBS SPORTS GOLAZO NETWORK [S3]
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
@@ -221,7 +238,7 @@ https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=CBS%20Sports%20Golazo%20Network%20FHD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=CBS%20Sports%20Golazo%20Network%20FHD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cef4/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWY0OjE3OTgxOTY3NjEyMzI6Y2RubGl2ZXR2LnR2OjU0MTRlM2UzZTkxMWE1MzkuMDlhMGFjNmIxZTE5MmIyYzU0NTg2ZmU5MTk0NmM0ZmJhNWY4YmQzOTc1YjJmMWJiZTZhZmYwZWZlYTM2N2QzOQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cef4/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWY0OjE3OTgyMjQxMjI4MDg6Y2RubGl2ZXR2LnR2OjM5MTlhODFjZTZlMWU2MTkuNTM1NjM4MDViMjQ2NjE2MTliZWIzMDI1NjQ1NTcyY2NlM2JlZWY4OTVhMTU3ZTgzZjE2OTZmMzE3YTc4YTI1Mg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="CBS.Sports.Network.HD.us2" tvg-name="CBS SPORTS NETWORK [S3]" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s59250_dark_360w_270h.png" group-title="TV",CBS SPORTS NETWORK [S3]
 #EXTVLCOPT:http-origin=https://tvnow.st
@@ -233,19 +250,19 @@ https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Chicago%20Sports%20Network%20CHSN%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Chicago%20Sports%20Network%20CHSN%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d280/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjgwOjE3OTgxOTY3NzA5MjA6Y2RubGl2ZXR2LnR2OjUxNmM3NDdjYjUyOTcyNTAuOTc3OTRjY2I0ZGE0ZTVjYTk0M2JjMDRmNDU0M2FhY2IxYTRjYmJjODE0YjBlNDM3ZjRkYmU5ZDE4OThkZTIwMw|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d280/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjgwOjE3OTgyMjQxNDM0NTE6Y2RubGl2ZXR2LnR2OmI4NmU1ZDkwNDQxNWU4YmEuYzJhYmY3NDc4ZGRhOWJhNWJiZjlmODEyNzZlODA0ZTQ5MmZmZjY5OTk3Yjg2N2ZmMmFhMTMyNDA5OTk5NmQyZg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="Eurosport1FHDUK." tvg-name="EUROSPORT 1 FHD UK [S1]" tvg-logo="" group-title="TV",EUROSPORT 1 FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Eurosport%201%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Eurosport%201%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8a7/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGE3OjE3OTgxOTY3NTE4NTE6Y2RubGl2ZXR2LnR2Ojk3NWNkZmQ2NjIwMTFmZDIuYmVjNGM4ZTM3OWUyMDZmYTk3NDYwMzgzZmY5ZDMzZGQ1MjJlYTI0MDQzMjczMTJkYmU2NDM2ZWVkNWZkOGZmMw|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8a7/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGE3OjE3OTgyMjQxMDI0OTA6Y2RubGl2ZXR2LnR2OjdlYmM5NDg3MGQyZWQ1MGMuZGU5MmMzYmNmZjlhMWViN2YxODYwYTBkNWQ1MDI1NGM1MzgyZThhYTkzMDMyN2Q1NTZjNmEzZGY0NTIzNmUwNg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="Eurosport2FHDUK." tvg-name="EUROSPORT 2 FHD UK [S1]" tvg-logo="" group-title="TV",EUROSPORT 2 FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Eurosport%202%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Eurosport%202%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8a8/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGE4OjE3OTgxOTY3NTIxMTU6Y2RubGl2ZXR2LnR2OmM1ZmVkY2M1YjM0YmRlNDEuY2NhNDI0ZDMzYzE1NTQwOGU3NjQ3MmIwNDFhMDk0Y2Y3ZWJlNjhlOWViODhlZjExNTM2MTU2NjAyMjJhNzg1ZA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8a8/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGE4OjE3OTgyMjQxMDMwODA6Y2RubGl2ZXR2LnR2OjdhYzBmY2Y3NzU2MDQyYTEuNTU2ODEyM2E5MDJhZDc3ZWVlNWM4NmM1MGQ4Mjg1YTU4NWQzODZkNmIxNGQyN2EyYzk1MjFmYWM2OTc5Yzg1Mw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="FS1.HD.us2" tvg-name="FOX SPORTS 1 [S3]" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s82541_dark_360w_270h.png" group-title="TV",FOX SPORTS 1 [S3]
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
@@ -254,19 +271,19 @@ http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%201%20FHD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%201%20FHD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf23/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjIzOjE3OTgxOTY3NjI5MDA6Y2RubGl2ZXR2LnR2OjkxMzU5MThlMzk4MTYxZmUuNWYzZjVkNTIyNjJiNjc3NGVlMzg5ZDNlMTA3MjI3MWJmMzllYTQxNzBjMGFiZWU1ODMzZDI5MGExMjRjNmQ0MA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf23/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjIzOjE3OTgyMjQxMjY1MTA6Y2RubGl2ZXR2LnR2OmI1ZTA0MjBjMTFjYTI2ZmEuYWE4NDRhZTk2MGUyNjMwNzhlYTY0OTkwNjIxOGRkYTc1YmM4NDczMzFkMjE5N2VhNmRiMjEzZmIwZjljMjgwNA|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="FoxSports2FHDUS." tvg-name="FOX SPORTS 2 FHD US [S1]" tvg-logo="" group-title="TV",FOX SPORTS 2 FHD US [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%202%20FHD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%202%20FHD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTgxOTY3NjMxNjQ6Y2RubGl2ZXR2LnR2Ojc0YWE4NmFiYzkyMmQ1YmYuYmYwM2ExZWFjYmJmMDBkMDMxNTAwNDk1Yjg2MjE0ZGQwMjljNTgxODE4ZTg0NjVlZDljNzE5ZmYzM2EyYjgyYQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTgyMjQxMjcxMjY6Y2RubGl2ZXR2LnR2OjliMjJkZjM5MDFkMDMzYWYuZjJjZTY5Mjc4YzMxZGQxMDYxM2M2ZDlmYWNkMmJhZGNhNmY5OTJiYzMxMWVjMjBkMDUzZTliYmU1MzExMmY4Nw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="MarqueeSportsNetworkFHDUS." tvg-name="MARQUEE SPORTS NETWORK FHD US [S1]" tvg-logo="" group-title="TV",MARQUEE SPORTS NETWORK FHD US [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Marquee%20Sports%20Network%20FHD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Marquee%20Sports%20Network%20FHD%20US&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf2f/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjJmOjE3OTgxOTY3NjM3MTY6Y2RubGl2ZXR2LnR2OjViZGYxY2EzOTQxMDY0NTguNzUwNmNiMjcyMDc4YjYzMzhhZTViMzJlNjU1YTAxMDliYzc5ODlkMWVlZDdjMmJkNDE3ZTFmNDVhNGZmY2Y0Zg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf2f/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjJmOjE3OTgyMjQxMjgzMDI6Y2RubGl2ZXR2LnR2OmM1ZDJkYWVjYjUwNDc0ZWIuM2U5MDE5MDhkN2Q0MTkwZDlhYTU1NDk2MzJiMzk4NDBmYTlkODJlNjZkODY0YTk3YzAzYzQ3MzdhZDk0NGJkZQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="plex.tv.NBC.Sports.NOW.plex" tvg-name="NBC SPORTS NOW [S3]" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s114140_dark_360w_270h.png" group-title="TV",NBC SPORTS NOW [S3]
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
@@ -278,175 +295,175 @@ http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%201%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%201%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8ab/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGFiOjE3OTgxOTY3NTIzODg6Y2RubGl2ZXR2LnR2OjAwYjAyZDJlNmU1NzUxYWUuNTk4YWQ0YTVmMjYyMjU3NDc2MDdhZTg5NzhmMjZiZTc4NmYwZDExMDNhNjQ0NGZlOTFiNzFhZjA2MTA5MmI4OA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8ab/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGFiOjE3OTgyMjQxMDM2NzM6Y2RubGl2ZXR2LnR2OjU3MTdlMTdkZGQ2MWYxYjQuNzlhOGUwNjRlZWJjMzg1MDY5NjVkOWNmOTUzZDJkMWI2YjZjOTFhNzkxMjE4MmQ1NzNiNWY4NGIxZDg5NjQ4OQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="PremierSports2FHDUK." tvg-name="PREMIER SPORTS 2 FHD UK [S1]" tvg-logo="" group-title="TV",PREMIER SPORTS 2 FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%202%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%202%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8b0/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGIwOjE3OTgxOTY3NTI2NTE6Y2RubGl2ZXR2LnR2OjI0ZDdjY2Y3NjgzMGU2OWYuZjI2N2M5MGQ2MjAxZDIxMjBlMmNjMmMzZjI3OWY1NjQxZThkOTU5MDgxN2JmNTg1MTEwYTY0OGRjNDY0MjhlMg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8b0/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGIwOjE3OTgyMjQxMDQyNzE6Y2RubGl2ZXR2LnR2OmIxMDkxZGFiYTQxY2I3ZDguY2RlNjgwYmQzZWYyN2UzZThhYmRhNTcwZmEzZjUyZjcyNjkyN2U3ZmM1YmFiMGFkOGU1MDQ2ZjM2ZDQ4ZDUyNQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySport1FHDDE." tvg-name="SKY SPORT 1 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT 1 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%201%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%201%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7ae/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2FlOjE3OTgxOTY3NDIwMTA6Y2RubGl2ZXR2LnR2OjUxNGQ2M2ViZjk5NjNlMWEuM2M3Y2ViOWZmMTg2YTMzMmIwYWU0NzIxZWMxNjM5NDg2N2ExMDczM2MyZThjMjcxMWFlMjhiNjFkZTM5ZTg5Zg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7ae/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2FlOjE3OTgyMjQwODEzNjU6Y2RubGl2ZXR2LnR2OjM5MmY2YTc2ODU2MGI4OWIuZmEyYmQwMDUyZTc3NmYzYWFhNzBkY2E0ZDVlOTcwZWIzN2IxODQyMTZjNDNkMzNiNzFlNzFhZTVkNWYwYzZiMA|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySport10FHDDE." tvg-name="SKY SPORT 10 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT 10 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%2010%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%2010%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7c6/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2M2OjE3OTgxOTY3NDQ0MzI6Y2RubGl2ZXR2LnR2OjNiY2JjYzlkNjFlNTQ3NDMuNTk5ZGZjMzE3MzM3MGVmYTk5MGY3MDFhZWNlNjY0ZDE3YjZmZTEwODVhM2RlMTk2NTA3OGUxODg0ZjYyMzNhYg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7c6/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2M2OjE3OTgyMjQwODY3MjM6Y2RubGl2ZXR2LnR2OmE5YjJiOWJmMmZhMGMzOWIuNDFiYTAyNzk1OGZhNDVkMDVkNTU2MTViN2M3MGVhODA5YmUwZDQ3NmQwMWU2M2Q1NzY1ZmE5NDhlNjgwNTM3ZA|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySport2FHDDE." tvg-name="SKY SPORT 2 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT 2 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%202%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%202%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7b0/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2IwOjE3OTgxOTY3NDIyNzg6Y2RubGl2ZXR2LnR2OjYxNjJiZDY2ZjE2OTQzZjUuN2Y2Mzc0ZDQ3NGVkY2MwMGM5MTNiNDc3YzVkZmE3NTQzY2QwOTk5OTkxNTBmZmMyMGJmNzM0MjNmYjVkOTRkOQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7b0/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2IwOjE3OTgyMjQwODE5NTg6Y2RubGl2ZXR2LnR2OjVmYjA3ODgzNmQ5NGI0ZDkuYzQ1YmZmNGE2ZWE3Mjg0NzkyZTUyZGY3ZDI2MTVjNmIxZDE1Mzk1ZWYyNWMwYmUzYzkwYzJiNThmMjI3Y2NlMw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySport3FHDDE." tvg-name="SKY SPORT 3 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT 3 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%203%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%203%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7b3/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2IzOjE3OTgxOTY3NDI1NDY6Y2RubGl2ZXR2LnR2OjJiNmFhZDk1ZGZkMzNmYzEuMTk3ODIxMmRmODVjZDgzMmEzMjRjNzM4OTk5MWEwZDRiMjQ3ZDc4NjFjNTZmYWVjMmQwMDI3Y2FmNzE5MWQzOA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7b3/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2IzOjE3OTgyMjQwODI1NTM6Y2RubGl2ZXR2LnR2OjI2MmE4NGJjMDg3M2UwNjAuYjM0NTJhNDliYTNkNzUzMjgwYzI0ODgzZTRmZWVlMGMxNTY4N2QxOGU5ZmQwYWZmNmQ2YzdhNGQxZDliOTNjYg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySport4FHDDE." tvg-name="SKY SPORT 4 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT 4 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%204%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%204%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7b6/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2I2OjE3OTgxOTY3NDI4MTE6Y2RubGl2ZXR2LnR2OjJhOGUxOGQ0YWQ0YzBlNWQuZjI4YTMyYmZiOWNhN2RiYTNmODRmZDRiYjNkY2UxMDVmMzQ5NjIxMjJlY2NlMWE3ZTM4NWYzYjdmMTY2NDcxNQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7b6/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2I2OjE3OTgyMjQwODMxNDc6Y2RubGl2ZXR2LnR2OjBjY2JkNjQyODQxMWMzY2UuNGJjZTI5YmVmYjk5OTljZDVhZmRiZThjZGZjMDJmNTk2MDU2ZDExM2ExYTgzNmQzZGUzZDgxNGFhYWEzM2ZkNw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySport5FHDDE." tvg-name="SKY SPORT 5 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT 5 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%205%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%205%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7b8/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2I4OjE3OTgxOTY3NDMwNzQ6Y2RubGl2ZXR2LnR2OjFiY2RmYTYwMWM3ZGE3Y2YuZDU0ZmFhOTI1NTI3NTkyNjJhZTc2YmZmMjRhMWVmYWM4ZjRlZDY5MjEwODM3Y2M2Y2EyNWI4ZmYxMjZmYzM5Ng|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7b8/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2I4OjE3OTgyMjQwODM3MzU6Y2RubGl2ZXR2LnR2OmZhMDMwNzA1ODFhMGI2ZmQuMzdlNjM1MWUwY2U1YjBkMGNhNzYyYTIyNzM2NTVlMzExNGRhNzE1Nzk2ZmFmZGMyMjRkZDg3YzY1MmI4MTFkZg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySport6FHDDE." tvg-name="SKY SPORT 6 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT 6 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%206%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%206%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7ba/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2JhOjE3OTgxOTY3NDMzMzc6Y2RubGl2ZXR2LnR2OjAwZDcxM2I4OWMxMDUwYzQuNjIzYzU5MmUxZTZhOTM0OGMwMTdmZDM1NmRmYjliMDdhMWRmMmI0NjZlYWEzNDc2MzUzZDgwYzRhODdlZmFjZA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7ba/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2JhOjE3OTgyMjQwODQzNDY6Y2RubGl2ZXR2LnR2OjM5NGFmYjY5ZGE4YjJkNTYuOGM1YTQxMTI0M2JlNmQxOTc1ZmIxNmNkOWFlNDY3ZDcyZTcxNDU4MWQ5ODQ3YmNmYjNmZTA5ZDU5MTkyOWJjMg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySport7FHDDE." tvg-name="SKY SPORT 7 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT 7 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%207%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%207%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7bc/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2JjOjE3OTgxOTY3NDM2MDA6Y2RubGl2ZXR2LnR2OmQ0YWUxNzA4NjFhNmJkMTkuYmJmZTcxMTkyMTU4ZjRjNjU5ZTlhYzYyMzE0NmU1ZjFlZDUyMjJhMGY1Zjc0MTM2ZTZiMWQ5ZDBhMDVhMWI2ZA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7bc/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2JjOjE3OTgyMjQwODQ5NDE6Y2RubGl2ZXR2LnR2OmFmNjJmNjMyNDNlZDliNzkuNzg0NjNkN2E2ZjBhMjZjM2FmMjFiNDc3OWVhYWJjNDhjMGY0ZDRmNGU1NTNkZmQwZmFjNThlZDgwMzdkZDIyNw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySport8FHDDE." tvg-name="SKY SPORT 8 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT 8 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%208%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%208%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7c0/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2MwOjE3OTgxOTY3NDM4NzU6Y2RubGl2ZXR2LnR2OmY0YzljY2ExY2I2MDRjNTguNTU4MjE2NDZlZTBkYzYwMzE2Yjk1ZTFlMzY3MGNkNmNjMDc5NTMxZTI4ZGNkNjhmYTNkMjk5N2UwM2NjNmZiYg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7c0/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2MwOjE3OTgyMjQwODU1MzY6Y2RubGl2ZXR2LnR2OjU3MTFiY2QxNWEzY2MxMjguNDNjZGJlNzExOTFiMGNjNWYzZTVmYmY1ODBjOWEyYzVlZWRhM2EyMzk4MjNiOTgxZjJiMDcxOGQ4OTJkMzA4OA|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySport9FHDDE." tvg-name="SKY SPORT 9 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT 9 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%209%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%209%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7c4/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2M0OjE3OTgxOTY3NDQxNTg6Y2RubGl2ZXR2LnR2OjZhMGJmNzRiYjU5Y2JiNDAuYzQxYzZjM2QyZDk2Njc3NjVmMTY1NGExMjRjYTQ2YjZlMWU2ZWIxOTVjNzlmZWY4NDM0NzQ0YWI3Y2Y4NmFmYQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7c4/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2M0OjE3OTgyMjQwODYxMjk6Y2RubGl2ZXR2LnR2OjZmNmEwOTI4ZjViNDNkZTEuNTgyY2NmODgzYTNjNWVkOTVmZTZjYzY1NWI4NmVhZjA1NGM5OGRmZjkzODM0OGRhN2QzMzI3MTc1ZDA0OWRlMQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportAustria3FHDAT." tvg-name="SKY SPORT AUSTRIA 3 FHD AT [S1]" tvg-logo="" group-title="TV",SKY SPORT AUSTRIA 3 FHD AT [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%203%20FHD%20AT&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%203%20FHD%20AT&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c802/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODAyOjE3OTgxOTY3NDYzNzI6Y2RubGl2ZXR2LnR2OmI0MzVhNzE0NjgzNDllOTcuNjQ3Yzk0OTlmYjZmZmY4MGFhOTkxNDFjZWE2MWE1YTA3NDYyMWQ0MDYzMzNhODY5YzhiN2JmZDM1NDIzNDgwOQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c802/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODAyOjE3OTgyMjQwOTEwNTE6Y2RubGl2ZXR2LnR2OjA2ZjEyZDEwYjA4MDUzOTkuY2U5ZDkxOTU5MDYyNDM0OWYwZGZhYTljYjQ0MmY1ZWI1OTVlZGNjNDc2MDFlNzY3NzM3MWM1ZjMzMWFiNTRkMQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportAustria4FHDAT." tvg-name="SKY SPORT AUSTRIA 4 FHD AT [S1]" tvg-logo="" group-title="TV",SKY SPORT AUSTRIA 4 FHD AT [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%204%20FHD%20AT&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%204%20FHD%20AT&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c803/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODAzOjE3OTgxOTY3NDY2NDI6Y2RubGl2ZXR2LnR2Ojc4YzQ4ZDY4N2EwZjdlYjUuN2I4MDE5NTE3YjdiZWVmNGRkY2QwZmVhNzVlMjJiNmM1MmE5NDE4N2Q1OGYyYTZiOTU0NDY0NjVlMTFiYjk4OA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c803/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODAzOjE3OTgyMjQwOTE2NDc6Y2RubGl2ZXR2LnR2OmI1ZWQyM2YzOWZjZDQwYmEuYjVjODAxNzZjYTFkZjIwYTYyMGQxMjhlZDA5OWExMWU2Yjg4NzI0NGMwMmRjZDg3OTBkMDEyNjQxM2M3OTg2Mg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportBundesliga1HDDE." tvg-name="SKY SPORT BUNDESLIGA 1 HD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT BUNDESLIGA 1 HD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%201%20HD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%201%20HD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9bb/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWJiOjE3OTgxOTY3NTc4NTY6Y2RubGl2ZXR2LnR2OmE0ZDUxZmYzYzY5NWRlYmUuZmUyMGFlNzY4ZDI3Y2U0MzZjNjE5YTA4NWZkNTFjMzdhOTYyMGEzZTY0NTBiOTYzOTFmZjhlMzlmNWFkNTRlZQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9bb/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWJiOjE3OTgyMjQxMTU2OTU6Y2RubGl2ZXR2LnR2OmQxZTAxNzIzYzIxYzRhMGMuYWRjYjdmMzAyNDhhYmQzYWNiNGU3N2FmY2U5M2ZkNGI5NGU0MDJhNDc4ZjE4M2VlZjJjNzBlNjlhN2MyZDg0YQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportBundesliga10HDDE." tvg-name="SKY SPORT BUNDESLIGA 10 HD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT BUNDESLIGA 10 HD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%2010%20HD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%2010%20HD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7ab/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2FiOjE3OTgxOTY3NDE3NDc6Y2RubGl2ZXR2LnR2OjVjOWVkODU2NTFkNjJlMDkuZmRhMjBiYjAwMTczNTMxM2ZlNzc5ZTA3NjI4NmJkNTNhNjhmNzQxMGE1YTUyY2EwZWM5YTJkMTkyNGQyNjk3ZA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7ab/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2FiOjE3OTgyMjQwODA3NzY6Y2RubGl2ZXR2LnR2OjBkYjNkZGUwYzA0YzY5MzIuNjNlMTQ0NmY4MjJjMmNhYjQ0NzExZDliZjI5ODQ0NDMwM2NkYjU1ODE2Nzc3ZWVkOGRlNjM3MGRjYjYxNjdmMQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportBundesliga2FHDDE." tvg-name="SKY SPORT BUNDESLIGA 2 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT BUNDESLIGA 2 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%202%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%202%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9bd/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWJkOjE3OTgxOTY3NTgxMzE6Y2RubGl2ZXR2LnR2OjRiMmRkYjM2Yjg2OGIxZjAuZTgwODZkY2JkNGM3Y2ZhZjA4ZmRkNzU4OTYyZTI5MjI1ZjRhOTg5ODcwN2Y5NmE5MjQzYjY4OTY0MjZmNWIwOA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9bd/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWJkOjE3OTgyMjQxMTYyODU6Y2RubGl2ZXR2LnR2OjMwZGMwMDI2YTM4ZDNiMzQuNzA5MWU1N2YzZTAxYTlmZmE0NjliY2QwMjQ1NmMwYmM2OWZiMTRhY2Q4NTY2MDc4MmI4YWU4ODQxNGE2NDI4ZQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportBundesliga3FHDDE." tvg-name="SKY SPORT BUNDESLIGA 3 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT BUNDESLIGA 3 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%203%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%203%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzliOjE3OTgxOTY3Mzk4MTY6Y2RubGl2ZXR2LnR2OjU2MWFlYzk1MDJkZGU2NDYuZWYzMTQ3YjVmZTYzOTQyM2RjZTA1OTNlMTAyN2M3ZTE0ODFlYmY1ZWE3OTUxNDBlNWI4MjNmMmZlOWJlYjVmMw|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzliOjE3OTgyMjQwNzY0Njk6Y2RubGl2ZXR2LnR2OmM4ODZkODY0MGNkZGNjYjMuZTg5Y2E0ODE4M2M1OGE2OTVlNWIyZDQ3YzA1MWE5MTk5ZmUxY2E4YzA1ZTM4MjViMDI3MmRiMThhN2YyNWFhMQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportBundesliga4FHDDE." tvg-name="SKY SPORT BUNDESLIGA 4 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT BUNDESLIGA 4 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%204%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%204%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79d/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzlkOjE3OTgxOTY3NDAxMjA6Y2RubGl2ZXR2LnR2OjM4Mjc1ZDRlMzdjNmMwZDYuYTcxNjVkMzExMzAxNTU5MzhhNzA2OWMxZmIyNjFiOGU5YzUwYjBiMTMzYzJkYWY4ZTVmZjJiZDk3ZDc3ZjYzOQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79d/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzlkOjE3OTgyMjQwNzcyMDU6Y2RubGl2ZXR2LnR2OjI2ZmQwYzA1YzU5NWRmMTkuYmNhNDA0NDNmNWU1MzVlMDEwNzIwNDg4ZTE5ZmFiZjczOTgwOGIzOWM0MDgwZmM4N2VkYjM5NmVlZTYzY2I2ZA|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportBundesliga5FHDDE." tvg-name="SKY SPORT BUNDESLIGA 5 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT BUNDESLIGA 5 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%205%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%205%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzlmOjE3OTgxOTY3NDAzOTQ6Y2RubGl2ZXR2LnR2OjMyZWYwNzI3NmQ0ZGUwZTguNDU1Mzk5MjVlYTViYjlhYzY4YWU1MmVkNGQ2ZjE2NWFmOWVkYzkyNmEzNDhlY2IxZGZkMmRmODlkZDY1M2FhOQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzlmOjE3OTgyMjQwNzc4MDE6Y2RubGl2ZXR2LnR2OmJmOWEzMTQ5MTdlOWQ4ZTAuNTA3MTAyZWJiMmZiN2Q1MWUzMjBlYmViODRmM2RhMzEyZjgyZmIxNDZiMmUyMWFmNmI4OThmNDI1NjdiMjhlZg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportBundesliga6FHDDE." tvg-name="SKY SPORT BUNDESLIGA 6 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT BUNDESLIGA 6 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%206%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%206%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7a1/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2ExOjE3OTgxOTY3NDA2Njg6Y2RubGl2ZXR2LnR2OmRhMTc2MjhjY2I5ZmJjZGYuOWQ3ZWQ1NzA0YTZlMDkwMTdkMWFiOGZhYjE2OTYzMjgxYTBjMmEyNjgwYzFhY2I2ZDlkMDBmNTlkNDkyNmFjYg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7a1/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2ExOjE3OTgyMjQwNzg0MDA6Y2RubGl2ZXR2LnR2OjVkMzc3NTRmZTkwYTgxOTYuMWQ3YjdkZmExMTZiNjU2NDY4ZTczY2Q1ZTQ1MjRmY2U1MjA4NzMzNjYwZjRhOTY4Yzg1ZTFhMmIzODc5NjhlMA|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportBundesliga7FHDDE." tvg-name="SKY SPORT BUNDESLIGA 7 FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT BUNDESLIGA 7 FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%207%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%207%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7a4/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2E0OjE3OTgxOTY3NDA5MzU6Y2RubGl2ZXR2LnR2OjQ0Mjg0YWI3MTZiYTMxMmQuYzIzZjM4Njg3N2VhMWIyZWFkN2ZjNDllODBmNWI4MWUyYmUyMjA0MWU2NjVhMmZkZmRjMDNkYWI5ZDQxZWUyMg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7a4/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2E0OjE3OTgyMjQwNzg5OTM6Y2RubGl2ZXR2LnR2OjlhM2FhNWY0OWYwZDE1NGUuMDJlMWNkOWE0YmQwOWEzZmY3MmU5YjMyYTIwMWRjN2NjYjg4ZDU5ZDhhY2YxNzQ1NmJjZGFmMmQ4YmJlNTYwNQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportBundesliga8HDDE." tvg-name="SKY SPORT BUNDESLIGA 8 HD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT BUNDESLIGA 8 HD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%208%20HD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%208%20HD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7a5/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2E1OjE3OTgxOTY3NDEyMDE6Y2RubGl2ZXR2LnR2OmRmNjQwZjhmZjE2ZjY0ZmQuYjAyOGEwYWE2NmZmZmE0ZjM2Zjg3OTY0YzM2MDRiZDQzMTcxMTg2YjZiY2U1MzJhMDE5NmM4Y2NjODEwZTMxNg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7a5/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2E1OjE3OTgyMjQwNzk1ODc6Y2RubGl2ZXR2LnR2OmFjYmM1OGNlMzQ5NTM5M2UuYmY3NTIyMWY3NWI2MTQ4Y2EzNDYxNGZhZGQ2OTA0OTZjMWY1OWM3MmMzMjFiYTk3ODY4NGY1ZTNhODZjM2Q4Yw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportBundesliga9HDDE." tvg-name="SKY SPORT BUNDESLIGA 9 HD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT BUNDESLIGA 9 HD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%209%20HD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%209%20HD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7a8/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2E4OjE3OTgxOTY3NDE0NjU6Y2RubGl2ZXR2LnR2OmNjNDY0YzhmMjE2YWI1ZDUuMjBiMjAzY2M3NzZkY2E0YWFkYzdiOWFmMzQyZWQ4ZTU4MDdlN2RlODgxZWQ1MTkxOWE2ZTE2Yjc4ZTc3Mjk4NA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7a8/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2E4OjE3OTgyMjQwODAxODM6Y2RubGl2ZXR2LnR2OmFhZmVmOWMwZDI5NmE0NTIuZGQxNDQzZjZmYmY5OTIxZjY3ZTM0ZGQzZjlmYTEzMjVlYWRmMTdiMTAwYWMwMTM1NDFmNDgyOWQyNmY0MWUzMg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportGolfFHDDE." tvg-name="SKY SPORT GOLF FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT GOLF FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Golf%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Golf%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7d8/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2Q4OjE3OTgxOTY3NDU4MjY6Y2RubGl2ZXR2LnR2OjYyMDJkMDNkNWY4MTczODEuZmZjMzRkZjY2YjRjMmZiZjZmYTk2MjJhMDc3MjE2ZWMwMDlhY2IwYjQ0Nzk3M2U5NDljMDkxM2VhY2VhMWJhMg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7d8/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2Q4OjE3OTgyMjQwODk4Mzc6Y2RubGl2ZXR2LnR2OmM5MjA2YzBkMTE0NmY1ZTMuY2IxMTczMWNhMjQ5YmU1MmIxMzI1ZGZhYjFjN2Q3OWY5MzRmZGMyZDNhYzAxYjlkOGY3ZWY4MjgzNDBmZDQxMA|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportMixFHDDE." tvg-name="SKY SPORT MIX FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT MIX FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Mix%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Mix%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7d1/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2QxOjE3OTgxOTY3NDUyMzc6Y2RubGl2ZXR2LnR2OjZiMTBlMWI4ZmE4MGY0YjAuOWZlYjI5NGZkMmZlYzBmNWE4MDk1YzVkNWVhNWQ2MGE2MWU4MWMxYjVjNGQ5Y2ZmNDE2ZmU0OWZmNTcyMTRkYg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7d1/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2QxOjE3OTgyMjQwODg1MDA6Y2RubGl2ZXR2LnR2OjhlYWZhZGEyNTcwMzNiYTcuZDc0MGU3NzcyODkwOGY4NGQxYmE5YjQwM2ZmZTVlMWU4OWI5ZjU1OTUwZTU2NDE3NGQ2OWZhMWU4ZGZjOGJhYw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportPremierLeagueFHDDE." tvg-name="SKY SPORT PREMIER LEAGUE FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT PREMIER LEAGUE FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Premier%20League%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Premier%20League%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7c9/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2M5OjE3OTgxOTY3NDQ2OTY6Y2RubGl2ZXR2LnR2OmU0YTlkYjNmZTE1OWY4YWEuZTQ0NTdhMjkzODJlNjRkMTYyNTg5YmExMTM2NjQ1YWFkYWQ5OTU5MGM3MThjNmE2NmQzZjZkZjFmZmRlODFhNQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7c9/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2M5OjE3OTgyMjQwODczMTg6Y2RubGl2ZXR2LnR2OjAyMjI1ZmU3ZjY1NDY1NTcuNGY3NGE3MjM0ODU5N2RmNjU3YWFlZGUwMTU1YmVjZDUwYjYxN2Y4ZWI5MTVhM2ZmZDkzNGU5ZDgxZTdlMDhjNQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportTennisFHDDE." tvg-name="SKY SPORT TENNIS FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT TENNIS FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Tennis%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Tennis%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7d4/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2Q0OjE3OTgxOTY3NDU1NTI6Y2RubGl2ZXR2LnR2OmJjNmIyMDYyNDVlMDk5YzEuNjdkNmVmNzEyOTM3ZWVhMTAxNTExMDc5OWNlNDg2Yzg4ZGUwYmQwYTE1Nzc5ZjU4OTQ2ZDcxYjJhMTdkYzAwMw|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7d4/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2Q0OjE3OTgyMjQwODkyMzc6Y2RubGl2ZXR2LnR2Ojk4NmRiMWYzYjdkYjViNmYuOTk1NGJiNmFmN2Q4ZjE4ZWYwZDJlYmM4OWMwM2RiNTJiNGE5MDk5OTkzNDI2MjNiNWE4MzNjMDJlMDczNmMxNg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportTopEventFHDDE." tvg-name="SKY SPORT TOP EVENT FHD DE [S1]" tvg-logo="" group-title="TV",SKY SPORT TOP EVENT FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Top%20Event%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Top%20Event%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7cb/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2NiOjE3OTgxOTY3NDQ5NjY6Y2RubGl2ZXR2LnR2OmE4MWMwZDgwY2M0YjViM2MuODljYzk4MzZlOTY1YjhjZmJiZjkyMTFmNDVmZjg2MDY2YzJlMGRmMWY0NDIwMzcyOWMxMTE5ZDI2MDg2Njc2OQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7cb/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2NiOjE3OTgyMjQwODc5MTM6Y2RubGl2ZXR2LnR2OjZjNWFkYmJmMDY1NDUwYjQuMjIxZDUzMjU5ZWYyZDVmM2ZjMTBlNDA3ZTlmOTljYmRhZDU4ZjVkZmNjNmJkNTUzNzZmOGYzODg0MTYzMGY1OQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySp.Action.uk" tvg-name="SKY SPORTS ACTION [S3]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-action-icon-uk.png" group-title="TV",SKY SPORTS ACTION [S3]
 http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
@@ -455,19 +472,19 @@ http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Action%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Action%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c86d/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODZkOjE3OTgxOTY3NDg1NTA6Y2RubGl2ZXR2LnR2OjIzOTJhMTMxYTRmYmYwOGEuYzU2ZmU5YjNmNWU3MDBmYTJhMmU2MDE5OGVhOThkOTg2YzJkYjY3MWZkMjNjZTZkNjI0ZDBmN2QyMjA2ZWRmZA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c86d/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODZkOjE3OTgyMjQwOTU4MDg6Y2RubGl2ZXR2LnR2OjUwZjIzOWIyNmVmNWFjYTguODhkNDA3ZWRhMjI3YmQ1MzY0ZDk2MmJhZDNiYTRmODc0YWU1ZGYwODIxY2UzNzc2ZWIyMmRlNjEwMTAxOTFmNQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportsArenaFHDUK." tvg-name="SKY SPORTS ARENA FHD UK [S1]" tvg-logo="" group-title="TV",SKY SPORTS ARENA FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Arena%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Arena%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c86a/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODZhOjE3OTgxOTY3NDgyODc6Y2RubGl2ZXR2LnR2OjgwOWQ4NDk4N2EwM2ZjNWYuZjY4Mjg0ZGM3YjFlZDcxYTg4MWRlNTVjYTJmMWEwYTcxYWQyYmRmMzZkNWQ0N2MwMGMzN2FiYzE0Y2QzOWM0NQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c86a/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODZhOjE3OTgyMjQwOTUyMTY6Y2RubGl2ZXR2LnR2OmVmYjdlZmZmYTc0MmRlMzQuZmM0MTEyYWQ4MTE1MTkyZWJlYjhhYjk4NzI3MDYwZTQ1OWQ2YmRjMDdkYjY5M2UxOTQ1YTNhZmI1ZTVkZDY3OQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportsCricketFHDUK." tvg-name="SKY SPORTS CRICKET FHD UK [S1]" tvg-logo="" group-title="TV",SKY SPORTS CRICKET FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Cricket%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Cricket%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c860/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODYwOjE3OTgxOTY3NDc0NjY6Y2RubGl2ZXR2LnR2OjcwY2Y3MDhjMzA4MmNmMDYuZGY1NDk0ZWI1YTIyYmFlZjc3ZWIxNTYyYjlkZWUyZWNmMzE0MmI0MDAxNmY5NWViMDliNWY1MWU1ZTdiYTJhYQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c860/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODYwOjE3OTgyMjQwOTM0Mzg6Y2RubGl2ZXR2LnR2OjczMzY2NDA5ODZmMzUzODYuZjRhMDQ2ZjMyNWIzN2Y2Y2ZmN2NlMDFkNWFiYWYxOGMxNjI3NmMwMDhkNmU4YjA1ZWI3OGIxYjFkYWI0YWRkOA|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySp.F1.uk" tvg-name="SKY SPORTS F1 [S3]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-f1-icon-uk.png" group-title="TV",SKY SPORTS F1 [S3]
 http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
@@ -476,31 +493,31 @@ http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20F1%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20F1%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c85c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODVjOjE3OTgxOTY3NDcxOTM6Y2RubGl2ZXR2LnR2OmVmZDViYTU3N2JlOGNkYTIuZTUwYTM3YmE5MzM0MjJlYzU4NmNkNjZlZGVhZTQyZmZkNDA3MzZjMGI5OWFlOWU2ZDY4ZDI4NmU3NjBmZWMzYw|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c85c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODVjOjE3OTgyMjQwOTI4NDI6Y2RubGl2ZXR2LnR2OjM0NzcwMDIzMTA1NTk0N2IuMTc4ODhmZjc2ZTA2OTY0MTJlYWRhNjNlOTExMTU3ZWVmNmFiYjQ5OGFkZDdmOTZlZWNiZmY0MzRkM2Q0NTc2Yw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportsFootballFHDUK." tvg-name="SKY SPORTS FOOTBALL FHD UK [S1]" tvg-logo="" group-title="TV",SKY SPORTS FOOTBALL FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Football%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Football%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhjOjE3OTgxOTY3NDk2MTY6Y2RubGl2ZXR2LnR2OjVjNmMyNWRmNjllYjUxZjguM2Y2MWFlYWU2OTNjNjAzZDA3NWI2ZTc4MTk3N2E5MTgwMDhiOGM1YzRlNGY2M2UwZmRkMzUzMGQxYTI5OTU5Mw|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhjOjE3OTgyMjQwOTgxODQ6Y2RubGl2ZXR2LnR2OmE0MDVlMDVjMTk0OGM5MjcuMmM1YzA1MDA1Yjc3MTI1NjE1NDZmZGY3ZjhiYzgxYzdlZGViMGNjMzc3ODk3YTcyZGJjNTE3YjkwNDA5OWU0Mw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportsGolfFHDUK." tvg-name="SKY SPORTS GOLF FHD UK [S1]" tvg-logo="" group-title="TV",SKY SPORTS GOLF FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c864/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY0OjE3OTgxOTY3NDc3MzY6Y2RubGl2ZXR2LnR2OmEyODBlZTZhMDEyNGM1ODQuODU2N2ViYzRiNTE2OGZhNzlmMjY3M2U0ZWY4YTkzOTU3NDRlNjkxMDYxMjVkOTc4NzQ0ZDExYTdkMmJkN2I3NQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c864/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY0OjE3OTgyMjQwOTQwMzI6Y2RubGl2ZXR2LnR2OmQ0MTBjNDljNDllZDFkNWEuYTI0ZmQxMzVhNGI5ZmRhYTZlYzc5NGU1YzA1Nzg5ZDJlNDdmMjIwMTI4YWQzMTJkYzg0MGVhM2U0MWJlNjQ5OA|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportsMainEventFHDUK." tvg-name="SKY SPORTS MAIN EVENT FHD UK [S1]" tvg-logo="" group-title="TV",SKY SPORTS MAIN EVENT FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTgxOTY3NDY5MTg6Y2RubGl2ZXR2LnR2OjU1MGExZTBmNzNkNWM2NGEuZmEzZjA3ZGRjNjYyMTNhOTk2MmExZWIyNmMwMGMzY2FjMWQ4MmRhODM2NzEyMzA3ZWU2MDliNTE5YjBiNDQ1ZA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTgyMjQwOTIyNDY6Y2RubGl2ZXR2LnR2OmRkZDY2MzYyYzgxODA0NmMuNTAzNDQwZGZkZTE4MWU3ZDNlY2YyYjMzZWM4YjIxNDFkZDEyNDQ5ZjlkYjk0ZDYxNzE5NDA5MjRkMTgxM2Q3MA|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportsMixFHDUK." tvg-name="SKY SPORTS MIX FHD UK [S1]" tvg-logo="" group-title="TV",SKY SPORTS MIX FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Mix%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Mix%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c873/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODczOjE3OTgxOTY3NDg4MjI6Y2RubGl2ZXR2LnR2Ojk5YmNmMTdiYzJlNjQxYjMuMGIzMWFkOTQyNjRlNzQzOWI3OTM2NGJmNzFmZTZhMTFhY2Y1OTU4MjczYzlkMTJiNmY3YzkyM2FjNmM2MTY2OA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c873/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODczOjE3OTgyMjQwOTY0MDM6Y2RubGl2ZXR2LnR2OjFiYmY1MDU1ODBjNGJjMDMuMTg2ZmU2OWJiNGZiOGJiZGFkOTc2MTc3YzA2OGZhZWEzMzE3YmM5ZTQzZDM4YzE3NmFhNTBjZGRlNWVkNGU0YQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="SKY SPORTS PREMIER LEAGUE [S3]" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-premier-league-icon-uk.png" group-title="TV",SKY SPORTS PREMIER LEAGUE [S3]
 http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
@@ -509,133 +526,127 @@ http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Premier%20League%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Premier%20League%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c888/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODg4OjE3OTgxOTY3NDkzNTI6Y2RubGl2ZXR2LnR2OjQ0MWY2N2E5MjlkZDEyNjkuYjU3NGJlYTE3Nzg2ZWMxNDU4NjJmYmM3MjYzMjM4ZGUxMmY4ZDU3MjJhY2FjZjZmNWMyMDFhZTc1YTAwOTJlMQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c888/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODg4OjE3OTgyMjQwOTc1ODU6Y2RubGl2ZXR2LnR2OmZmOTJjODExZmE0NmExYjMuYTY4Zjc0MDAzZDZmZDM5OTQ1YTc5NjY2ODQ5ZTM2MGUyZTVlZTk0MmU4NmQxYmViMjU3ZTYxYWYyNjZjYTk2Mw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportsRacingFHDUK." tvg-name="SKY SPORTS RACING FHD UK [S1]" tvg-logo="" group-title="TV",SKY SPORTS RACING FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Racing%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Racing%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c87b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODdiOjE3OTgxOTY3NDkwODU6Y2RubGl2ZXR2LnR2OjUxYTQ1MTAyMTMzNGMxMzEuMjlmNzA5ZTViYzNhYjVmMjNiYTRmNTIxZGVmZjQyNTVjMDYwYmM3ZDBiZGQ3ZGVlM2UzOWY4ODcxYWZkYWUxMA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c87b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODdiOjE3OTgyMjQwOTY5OTI6Y2RubGl2ZXR2LnR2OjAyOGNjMjA3MWFhY2E1MWEuM2JjOTk3NmVmZmY1ZjBlMTI1NjVmYjkzZGM5OTcxM2M5OGY3ZTBlYmNmYjM1YzhiYWIxOGRmNGQ0MjRkYzEzNQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SkySportsTennisFHDUK." tvg-name="SKY SPORTS TENNIS FHD UK [S1]" tvg-logo="" group-title="TV",SKY SPORTS TENNIS FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Tennis%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Tennis%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c867/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY3OjE3OTgxOTY3NDgwMjE6Y2RubGl2ZXR2LnR2OjNmZTM0OTRjODliZTA2MGIuZTcyMzY3MGVmODBlY2EzZmViZjE0OGNlZGE5ZjI3N2MxMDViNWVjY2UwNmEzYjUwODYxOThkYWNjZDc3YTMyYQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c867/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY3OjE3OTgyMjQwOTQ2MjQ6Y2RubGl2ZXR2LnR2OjllNDFjYjVmY2UzMGM5ZTUuYjJkMTVmNjg5ODMxMjRhZDY4NjU0NjExODMwNzVhNTYyN2EzNzNkN2YwZmFmNmE5ZTJkN2JhZDVmNDhkNzI4MQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="SportdigitalFussballFHDDE." tvg-name="SPORTDIGITAL FUSSBALL FHD DE [S1]" tvg-logo="" group-title="TV",SPORTDIGITAL FUSSBALL FHD DE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sportdigital%20Fussball%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Sportdigital%20Fussball%20FHD%20DE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7e0/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2UwOjE3OTgxOTY3NDYxMDQ6Y2RubGl2ZXR2LnR2OjQxZTE5ZTU2NWQ5ZGM4MWEuZGFjZmQ4NTgwZmY0OWNhZTlkMjVjMzZiNGU3MmUxYmY0NTUxZTA1NWM0MDI1MDU1YTg5ZDk1ODY2Njc4ZGRjNA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7e0/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2UwOjE3OTgyMjQwOTA0MzI6Y2RubGl2ZXR2LnR2OmQ3YjBhOGNlYjUwYzE1Y2UuNmVmM2IyZDM5OTBkNDY3MzY3ZjlhOTEzMjcyOTU0NmI1ZGNiODllYzhmNmU3NTkxY2RiZWY4ZjhiZGE5ZTRkMQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="TNTSports1FHDUK." tvg-name="TNT SPORTS 1 FHD UK [S1]" tvg-logo="" group-title="TV",TNT SPORTS 1 FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%201%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%201%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhmOjE3OTgxOTY3NDk4ODg6Y2RubGl2ZXR2LnR2OjIwZWQ0ZjY1YzA0ODNmOTUuODMxODc5ZGUxNmNhM2M3OGI0YzM5ZmQzMmU0NDczYWU4ZjFkYTA0MGY2NjJkMjcyMTlmOGRlYzNjYTFhOTVmNQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhmOjE3OTgyMjQwOTg3Nzg6Y2RubGl2ZXR2LnR2OjI2NmMwODgzMjkyMTA5ZTIuOTJiMjkxNWM2ZjE2MjEwZGY1ZTFhYWRlMzk0ZmFmMGQyZmUwNzNjZjZjYmU1ZGEzNjNhZmU3M2JhMjYwYzE1MA|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="TNTSports2FHDUK." tvg-name="TNT SPORTS 2 FHD UK [S1]" tvg-logo="" group-title="TV",TNT SPORTS 2 FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%202%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%202%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODkyOjE3OTgxOTY3NTAxNTY6Y2RubGl2ZXR2LnR2OmRiY2VhN2U5OGQ2MDZkNDAuNGNjZDViOGU1YmI1OGFhYmQ1YzU4N2M4OTBkNTJkMjFjMGYxN2U4ZDA1ODg2MzNkMzBhYmRmNjg5OWUyNDVjZA|x-forwarded-for:109.236.88.82
-
-#EXTINF:-1 tvg-id="TNTSports3FHDUK." tvg-name="TNT SPORTS 3 FHD UK [S1]" tvg-logo="" group-title="TV",TNT SPORTS 3 FHD UK [S1]
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%203%20FHD%20UK&code=&user=streamsports99&plan=vip
-#EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%203%20FHD%20UK&code=&user=streamsports99&plan=vip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODk3OjE3OTgxOTY3NTA0MjY6Y2RubGl2ZXR2LnR2OjU1N2FlN2U2ZGEzZDIwYWIuNjVjMzIwMGRmMzVjZDY3OWZiNjc2MjY4MzIxM2M4MjIzOTY2MjBhYTQ2OTc2ZWU5OTMwMjViZjlhNWFjMjZhOA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODkyOjE3OTgyMjQwOTkzNzI6Y2RubGl2ZXR2LnR2OmIzMGNmN2UyZmMzMTVkNjguYjJlYjhhMWQ1MTdkODBhZGVjOGFjOGYzYjgzYjNhM2YwODUzYzBhM2Q1YTE2NzM3Y2MyNzVhMTY1MDZiNTEyMQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="TNTSports4FHDUK." tvg-name="TNT SPORTS 4 FHD UK [S1]" tvg-logo="" group-title="TV",TNT SPORTS 4 FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%204%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%204%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTgxOTY3NTA2OTA6Y2RubGl2ZXR2LnR2OjYxYTk0NmFhNGIwZTQ0YmMuNjdhZmM4ODQwNDBlNjMwZmRmN2QyOTU5MDI1MzY1MmM3NWIzOGQ4ZTkxYWU4OWQxODhhNjg4M2U5M2I4NWU1Ng|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTgyMjQwOTk5NjQ6Y2RubGl2ZXR2LnR2OmFiNGUzMzE2OWNhYjc3MWMuZjhjZTRjNmJkODg5MzI0NTE2ZDFiMTM2M2Q3OTgzZmEyODgyOWFmMGJmNjY0NGY4NjRjYzg3YWZkY2I5NmY2Ng|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="TNTSports5FHDUK." tvg-name="TNT SPORTS 5 FHD UK [S1]" tvg-logo="" group-title="TV",TNT SPORTS 5 FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%205%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%205%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89d/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODlkOjE3OTgxOTY3NTEwMDQ6Y2RubGl2ZXR2LnR2OjU1MDQ4OTE5OWJkNDgyMjYuZWQyMTFjZmYwMWVmMDEzNzM3YjRiZGNkMDNlMTI0Mzk1MDY3ZWE5Njk5YWZiMzNmNWZkODY5OTlhOWJhYzI1Yg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89d/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODlkOjE3OTgyMjQxMDA1NTc6Y2RubGl2ZXR2LnR2OmI2ZWZiY2NlY2E0ZDljYWQuMmZhOGM4ZDE3MTQ4YTAxODYxOGQ1Yzg4NDhhZDMyOTQxMzgwODQ5NmZhZjAxZDQ2MjhmOGJkMzM1ZDc5Y2RiZQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="TNTSports6UK." tvg-name="TNT SPORTS 6 UK [S1]" tvg-logo="" group-title="TV",TNT SPORTS 6 UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%206%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%206%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89e/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODllOjE3OTgxOTY3NTEyNzQ6Y2RubGl2ZXR2LnR2OjNmNjczZDRjM2UyYjJhYjEuZGVjMTA4NjdlOGQ5OTQ1YTliOTY0NzhkZThlZDFlZTM2ZmYyOTRlZmUwMmI1YTUwYzM4YjM1YWJiNmEzNjlkOQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89e/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODllOjE3OTgyMjQxMDEyODQ6Y2RubGl2ZXR2LnR2Ojk3ODczNDU4NzE2ZTIyZTUuYzllMzU1NjcyOTAwM2M3MWQwMTY5MTBmOWY4ZGUzNmU1MWFhODgwMzlhNThhMGEzNTU3Yzc1ZTRkMjJmODliMg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="TNTSports8UK." tvg-name="TNT SPORTS 8 UK [S1]" tvg-logo="" group-title="TV",TNT SPORTS 8 UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%208%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%208%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8a0/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGEwOjE3OTgxOTY3NTE1NDg6Y2RubGl2ZXR2LnR2OjQ1Y2ExNDc0M2I0Y2M3MDQuZTczNDk4MTBjYjUwOTg0N2NlZGNkMThlM2MwMDgzNTQ0MjNkYWJhYzQ0OWM0ZmE4MDJlMmNmYmZlNTQwYzE4Zg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8a0/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGEwOjE3OTgyMjQxMDE4OTY6Y2RubGl2ZXR2LnR2OjY0N2UyMWY0YjJkMGQ1NzYuMzdlZTAxMmYxYjQ2MTkxNmY3ODJjNDkxYTA5MTkzMGEwMmIxNmVlM2Y2YmRmZjRlMjc4NDI3YTc0YmY1Y2IxYw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="TV2SportHDDK." tvg-name="TV2 SPORT HD DK [S1]" tvg-logo="" group-title="TV",TV2 SPORT HD DK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TV2%20Sport%20HD%20DK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TV2%20Sport%20HD%20DK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c422/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNDIyOjE3OTgxOTY3MzYwNDA6Y2RubGl2ZXR2LnR2OmE3MzY3OTg0YzJjNzliYzAuNDVjMWVlNTc0OGJkNDIyODk0MjMxYzE3ZmEzZjMwN2UxZTIwZTQwMmEyMWY3M2NkZDBmNTgyMjc3NGMxNGQxOA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c422/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNDIyOjE3OTgyMjQwNjgxNTc6Y2RubGl2ZXR2LnR2OjllN2Y0NGQ3M2NhN2I4OWQuMTcyMmFhMmYxYzFkMTljOWEwOTExN2VjODA5YzhkN2I4NTlmYjgxYzYzZTE0NDU2MDM5YTM1YjAxNjJhOTNiZQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="TV2SportXHDDK." tvg-name="TV2 SPORT X HD DK [S1]" tvg-logo="" group-title="TV",TV2 SPORT X HD DK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TV2%20Sport%20X%20HD%20DK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TV2%20Sport%20X%20HD%20DK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c425/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNDI1OjE3OTgxOTY3MzYzMTY6Y2RubGl2ZXR2LnR2OmM0MDQ5NzBiNjZmZDVlODcuNDFjYmU1NmU5MTczYTUzMTQ3YTkzNDA2MWNlZWU3OWFiNTNkNjNhZGQ0MjA1Njk0NzNhYjJhNzg5YTFmOTRjOA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c425/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNDI1OjE3OTgyMjQwNjg3NDk6Y2RubGl2ZXR2LnR2OmQ2NTUyMTllZDNhMzNlM2UuNWNkYTBkODUyZjBhMjBkMTg4MWRmYTRiNzMwZDFmNzcyNDI5MzlkOTM4MzhhMmRkZmU1ODM0NTdjM2JlY2E2ZQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="TV3SportHDDK." tvg-name="TV3 SPORT HD DK [S1]" tvg-logo="" group-title="TV",TV3 SPORT HD DK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TV3%20Sport%20HD%20DK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TV3%20Sport%20HD%20DK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c438/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNDM4OjE3OTgxOTY3MzcxMjY6Y2RubGl2ZXR2LnR2OjdjNmEyZmVlZDU0MDM3MTMuNjY5YjI2NzE3Y2RmZjlkYzY2NWYzOTk0Mzc2MTRjNWIwMTdmM2E3MDYwYTM3YmU1ZGM3NjBiMTNjNWEzMjA4Zg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c438/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNDM4OjE3OTgyMjQwNzA1MjQ6Y2RubGl2ZXR2LnR2OmYxMDAxYzA3YjBjN2ZmOTQuNzBiNjQ5OTZjYmZiZmRhZDI2MWEzNTkyYTQyNmNkOGU3ODc2NDg4M2Y3YzUwM2ZkYmUxOWIwMDg2YmFiZjRkMg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="TV4SportkanalenSE." tvg-name="TV4 SPORTKANALEN SE [S1]" tvg-logo="" group-title="TV",TV4 SPORTKANALEN SE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Sportkanalen%20SE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Sportkanalen%20SE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c4e2/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNGUyOjE3OTgxOTY3Mzc0MDE6Y2RubGl2ZXR2LnR2OjgyNjE4NmU1ZTQ2M2NjYjcuNDgzMGU0ODA3NzRmN2M1YjljYmY0N2RmYzhiMTRmN2M4M2JiN2U4NTI4M2RmNDE2NjdjNWUyYzFmMjFhYjIwNw|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c4e2/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNGUyOjE3OTgyMjQwNzExMjM6Y2RubGl2ZXR2LnR2OjY0OWM2YWQ4ZGQ1YzY4NmEuZWJmNzM3YWQzNTBhZDkwZTA0MzllMGQzNzliYTllNDBlOWU4ZDNhMjEyMzNlOWUyODFkMjUxNTg5MWY0NGZhYw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="VSport1SE." tvg-name="V SPORT 1 SE [S1]" tvg-logo="" group-title="TV",V SPORT 1 SE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%201%20SE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%201%20SE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c4f6/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNGY2OjE3OTgxOTY3Mzc2Nzg6Y2RubGl2ZXR2LnR2OmZjY2I0NDRiZmUwOTNkZjUuMTA5NmMyYjQ4NGUwNmIyMzllYjgxODRmMjRmNjZjYjY1ZTI3MmU3OGNjMjRhM2ExY2Y0ZTc3OWU5NzgyZmYzMQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c4f6/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNGY2OjE3OTgyMjQwNzE3MjU6Y2RubGl2ZXR2LnR2OjczN2M3N2Q0Y2Q5NDIxMGMuMmNhMzZhZGY3MTNkZjhhMmE1MTNjZjhiMDJmNmZkNWVjYmU0NzRkNTYxODRiM2Q5MDM3MGQ5YmM2MGUxYzUxYw|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="VSportExtraHDFI." tvg-name="V SPORT EXTRA HD FI [S1]" tvg-logo="" group-title="TV",V SPORT EXTRA HD FI [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Extra%20HD%20FI&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Extra%20HD%20FI&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c75f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzVmOjE3OTgxOTY3MzkyODk6Y2RubGl2ZXR2LnR2OjQ0Y2QwNWJkYzRlN2JhZjAuYjdhZjkwMzk4MjlhZDBiYzg3YmVhNzRiZTYyMGI1ZjhkNTBlODA1NmIyNmJmZTYzZWI5NDBlZjdlNmQwYzI1MA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c75f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzVmOjE3OTgyMjQwNzUyODc6Y2RubGl2ZXR2LnR2OjliMzNlMmYzOWQ0ZGY5MDcuZDhlZmY0N2RkYTkwOGEzZTkyZTdkN2FlN2QyNGYxZTVmOGFkOTljNTYzYWJmNDAxZWE3NmU1NzBhZDllYjE5MQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="VSportFootballHDFI." tvg-name="V SPORT FOOTBALL HD FI [S1]" tvg-logo="" group-title="TV",V SPORT FOOTBALL HD FI [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Football%20HD%20FI&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Football%20HD%20FI&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c760/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzYwOjE3OTgxOTY3Mzk1NTM6Y2RubGl2ZXR2LnR2OjdmZTVhZTU2YTBhOWJjNmMuNmEyMGE1YTAzZDNhMjRkNjEyYjE5ZjE1ZWM0ODJlOWQ3OWRkNzk0M2EyOWQ3NzBmYmEzNzFlMjE4OWIyYmU0Zg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c760/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzYwOjE3OTgyMjQwNzU4Nzk6Y2RubGl2ZXR2LnR2OjgwZDNkZjQxZWNhY2M3ZDYuZGZmYTcwNDNhNzQxNGViNzNlYWUyMTBlNGVlYWVhYzE4OTI5ZmZhOTczODY0Mzc2YzBjZjNjOTNiOWFjNWU5Zg|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="VSportMotorSE." tvg-name="V SPORT MOTOR SE [S1]" tvg-logo="" group-title="TV",V SPORT MOTOR SE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Motor%20SE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Motor%20SE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c4f8/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNGY4OjE3OTgxOTY3Mzc5NTQ6Y2RubGl2ZXR2LnR2OjY1MjdlNjk5MGI5ZTZiNGIuOWNjZDA1NzQ2NzcwMTY1MjUzYzhjMmNjYmI0ZmQ3NzRhYWU5NmQ5MjNiMTI0ZWQ5ZWQzNDVlNzg5MmJiMzUxMg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c4f8/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNGY4OjE3OTgyMjQwNzIzMTc6Y2RubGl2ZXR2LnR2OjE0YTUyYzZmOTdiMzBkMGEuZWZlNTc5NGM0Yjc2NzM1ZWFiZDdjNmM5YzE4ZjhhYWNkNmY1YzhjM2RhNzQ5Mzk4OTBkZmE2OTMwYWE4MDZiZA|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="VSportPremiumSE." tvg-name="V SPORT PREMIUM SE [S1]" tvg-logo="" group-title="TV",V SPORT PREMIUM SE [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Premium%20SE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Premium%20SE&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c4fa/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNGZhOjE3OTgxOTY3MzgyMjA6Y2RubGl2ZXR2LnR2OmY5NDkzYjE5ODEzYTllY2YuZTEwODlkZDg0YWUyYWY3MTc5NWJhNjhlNTQyMGNlNDc1ZGIzZDk2MjFkMmEwZGI1MTczODE5OTQ0ZjE4ODJkMA|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c4fa/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNGZhOjE3OTgyMjQwNzI5MTE6Y2RubGl2ZXR2LnR2OmY3MjAzMzgyMDYwYTViYzcuOWRjYWU5NzRkNWQyNjgxZTk3NWM2MWFhMTRhZjAyNWYxYjJmYTM4OWI5YzcwNzIyNTNhOTQyZDliYTFmNmUzZQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="ViaplaySports1FHDUK." tvg-name="VIAPLAY SPORTS 1 FHD UK [S1]" tvg-logo="" group-title="TV",VIAPLAY SPORTS 1 FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sports%201%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sports%201%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8b6/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGI2OjE3OTgxOTY3NTI5MjY6Y2RubGl2ZXR2LnR2OjJlYWMwN2MyZmFjNTExODkuZTZmYTc1NDQyODJhYTdiMWNmYzY5OGU0NzUzY2Q1NjFkYjMzYzFjMmNlNDhjNGVhYWE2NzdkNjhkNzg5NTkwOQ|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8b6/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGI2OjE3OTgyMjQxMDQ4NjU6Y2RubGl2ZXR2LnR2OmJlNzAzNGQyZTE2NzFlMWYuNjliMmU4NGM3YjI1ODk5OGY2YmE5NjEwYzZjNzU3OTE3ZDUyNmViOTYyNDMzYzljYWFmYTQ3OTMzYmNkZTJiNQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="ViaplaySports2FHDUK." tvg-name="VIAPLAY SPORTS 2 FHD UK [S1]" tvg-logo="" group-title="TV",VIAPLAY SPORTS 2 FHD UK [S1]
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sports%202%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-origin=https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sports%202%20FHD%20UK&code=&user=streamsports99&plan=vip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8b9/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGI5OjE3OTgxOTY3NTMxOTc6Y2RubGl2ZXR2LnR2OmYxZjcyMGNiNTViYzg4ZmQuZTYzZTc4ZDE5OWZkZjNhNDlkMjZmMjkyYTg1ZDYyMGE2ODg1M2UyMDFkNTE0YzA2ODY5MzNjNTVlN2RiODM2Yg|x-forwarded-for:109.236.88.82
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8b9/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGI5OjE3OTgyMjQxMDU0NTM6Y2RubGl2ZXR2LnR2OmVmYzcyNTBmOTNiYWMwODMuODE0MGYzYzBjZmY5MTAzNzQ0NDIzNzMwN2JhYjJiZmMzMmVhYjVhNzdjZDcyZDFhMGIxMzRkZWU3NDU4MWRhNQ|x-forwarded-for:109.236.88.82
 
 #EXTINF:-1 tvg-id="plex.tv.Willow.Sports.plex" tvg-name="WILLOW SPORTS [S3]" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s164602_dark_360w_270h.png" group-title="TV",WILLOW SPORTS [S3]
 https://amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv/playlist/amg01269-willowtvfast-willowplus-distrotvus/playlist.m3u8
@@ -2575,18 +2586,24 @@ http://proxpanel.live:80/Quay/Quay/287246
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="caribtvjsports.jm" tvg-name="Carib TVJ_Sports_Network" tvg-logo="https://logo.m3uassets.com/tvjsportsnetwork.png" group-title="TSN",Carib TVJ_Sports_Network
 http://proxpanel.live:80/Quay/Quay/303782
 
-#EXTINF:-1 tvg-id="Dhaka Wanderers Club vs Bangladesh Police FC - HD SERVER" tvg-name="Dhaka Wanderers Club vs Bangladesh Police FC - HD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dhaka%20Wanderers%20Club%20vs%20Bangladesh%20Police%20FC.jpg" group-title="[S3] Football",Dhaka Wanderers Club vs Bangladesh Police FC - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=fd63949be818c4477209be43412744b1&wsABSTime=1798229046
-#EXTINF:-1 tvg-id="Dhaka Wanderers Club vs Bangladesh Police FC - TAPMAD - AQ" tvg-name="Dhaka Wanderers Club vs Bangladesh Police FC - TAPMAD - AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dhaka%20Wanderers%20Club%20vs%20Bangladesh%20Police%20FC.jpg" group-title="[S3] Football",Dhaka Wanderers Club vs Bangladesh Police FC - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
-#EXTINF:-1 tvg-id="Mohammedan SC vs Chattogram City FC - HD SERVER" tvg-name="Mohammedan SC vs Chattogram City FC - HD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mohammedan%20SC%20vs%20Chattogram%20City%20FC.jpg" group-title="[S3] Football",Mohammedan SC vs Chattogram City FC - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=7d7a6cd048245b413e2fd0e7240e42ba&wsABSTime=1798229157
-#EXTINF:-1 tvg-id="Mohammedan SC vs Chattogram City FC - TAPMAD - AQ" tvg-name="Mohammedan SC vs Chattogram City FC - TAPMAD - AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mohammedan%20SC%20vs%20Chattogram%20City%20FC.jpg" group-title="[S3] Football",Mohammedan SC vs Chattogram City FC - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8
-#EXTINF:-1 tvg-id="PWD SC vs Bashundhara Kings - HD SERVER" tvg-name="PWD SC vs Bashundhara Kings - HD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/PWD%20SC%20vs%20Bashundhara%20Kings.jpg" group-title="[S3] Football",PWD SC vs Bashundhara Kings - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel10.flv
-#EXTINF:-1 tvg-id="PWD SC vs Bashundhara Kings - TAPMAD - AQ" tvg-name="PWD SC vs Bashundhara Kings - TAPMAD - AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/PWD%20SC%20vs%20Bashundhara%20Kings.jpg" group-title="[S3] Football",PWD SC vs Bashundhara Kings - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
+#EXTINF:-1 tvg-id="Al Ittifaq vs A'ali - HD SERVER" tvg-name="Al Ittifaq vs A'ali - HD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al%20Ittifaq%20vs%20A%27ali.jpg" group-title="[S3] Football",Al Ittifaq vs A'ali - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel17.flv
+#EXTINF:-1 tvg-id="Al Ittifaq vs A'ali - SD STREAM" tvg-name="Al Ittifaq vs A'ali - SD STREAM" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al%20Ittifaq%20vs%20A%27ali.jpg" group-title="[S3] Football",Al Ittifaq vs A'ali - SD STREAM
+http://193.47.62.41/hls/NJNJNJ.m3u8
+#EXTINF:-1 tvg-id="Al-Jazira vs Al-Dhafra - FHD STREAM" tvg-name="Al-Jazira vs Al-Dhafra - FHD STREAM" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Jazira%20vs%20Al-Dhafra.jpg" group-title="[S3] Football",Al-Jazira vs Al-Dhafra - FHD STREAM
+https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8
+#EXTINF:-1 tvg-id="Al-Jazira vs Al-Dhafra - HD SERVER" tvg-name="Al-Jazira vs Al-Dhafra - HD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Jazira%20vs%20Al-Dhafra.jpg" group-title="[S3] Football",Al-Jazira vs Al-Dhafra - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel14.flv
+#EXTINF:-1 tvg-id="Al-Jazira vs Al-Dhafra - HD STREAM [BK[" tvg-name="Al-Jazira vs Al-Dhafra - HD STREAM [BK[" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Jazira%20vs%20Al-Dhafra.jpg" group-title="[S3] Football",Al-Jazira vs Al-Dhafra - HD STREAM [BK[
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-id="Al-Jazira vs Al-Dhafra - SD STREAM" tvg-name="Al-Jazira vs Al-Dhafra - SD STREAM" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Jazira%20vs%20Al-Dhafra.jpg" group-title="[S3] Football",Al-Jazira vs Al-Dhafra - SD STREAM
+http://193.47.62.41/hls/JUJUJUA.m3u8
+#EXTINF:-1 tvg-id="Manama vs Al Najma - HD SERVER" tvg-name="Manama vs Al Najma - HD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manama%20vs%20Al%20Najma.jpg" group-title="[S3] Football",Manama vs Al Najma - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel13.flv
+#EXTINF:-1 tvg-id="Manama vs Al Najma - SD STREAM" tvg-name="Manama vs Al Najma - SD STREAM" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manama%20vs%20Al%20Najma.jpg" group-title="[S3] Football",Manama vs Al Najma - SD STREAM
+http://193.47.62.41/hls/NJNJNJA.m3u8
+#EXTINF:-1 tvg-id="Shabab Al-Ahli Dubai vs Al-Wahda FC - SM IPTV Live" tvg-name="Shabab Al-Ahli Dubai vs Al-Wahda FC - SM IPTV Live" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Shabab%20Al-Ahli%20Dubai%20vs%20Al-Wahda%20FC.jpg" group-title="[S3] Football",Shabab Al-Ahli Dubai vs Al-Wahda FC - SM IPTV Live
+http://193.47.62.41/hls/JUJUJUA.m3u8
 #EXTINF:-1 tvg-id="AFC Champions League Elite(Football)" tvg-name="Al-Nassr - Al-Wasl - Link 1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="AFC Champions League Elite",Al-Nassr - Al-Wasl - Link 1
 http://cricfy-tv.net/promo/cricfy-promo.m3u8
 #EXTINF:-1 tvg-id="Championship(Football)" tvg-name="Blackburn - Birmingham - Link 1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Championship",Blackburn - Birmingham - Link 1
@@ -2661,10 +2678,38 @@ http://cricfy-tv.net/promo/cricfy-promo.m3u8
 http://cricfy-tv.net/promo/cricfy-promo.m3u8
 #EXTINF:-1 tvg-id="Scottish Premiership(Football)" tvg-name="Kilmarnock - Rangers - Link 1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Scottish Premiership",Kilmarnock - Rangers - Link 1
 http://cricfy-tv.net/promo/cricfy-promo.m3u8
+#EXTINF:-1 tvg-id="D3 Trophy T20 vs D3 Trophy T20 - FANCODE [IND]" tvg-name="D3 Trophy T20 vs D3 Trophy T20 - FANCODE [IND]" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="[S3] Cricket",D3 Trophy T20 vs D3 Trophy T20 - FANCODE [IND]
+https://in-mc-vod.fancode.com/mumbai/4251688_english_hls_7c707bb04c63129_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="D3 Trophy T20 vs D3 Trophy T20 - T SPORTS - AQ" tvg-name="D3 Trophy T20 vs D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="[S3] Cricket",D3 Trophy T20 vs D3 Trophy T20 - T SPORTS - AQ
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+#EXTINF:-1 tvg-id="D3 Trophy T20 vs D3 Trophy T20 - T SPORTS FHD" tvg-name="D3 Trophy T20 vs D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="[S3] Cricket",D3 Trophy T20 vs D3 Trophy T20 - T SPORTS FHD
+http://103.209.196.22:84/feed1001/index.m3u8
+#EXTINF:-1 tvg-id="D3 Trophy T20 vs D3 Trophy T20 - T SPORTS HD" tvg-name="D3 Trophy T20 vs D3 Trophy T20 - T SPORTS HD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="[S3] Cricket",D3 Trophy T20 vs D3 Trophy T20 - T SPORTS HD
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+#EXTINF:-1 tvg-id="ONE vs ONE - BEIN SPORTS AQ" tvg-name="ONE vs ONE - BEIN SPORTS AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ONE%20vs%20ONE.jpg" group-title="[S3] Mixed Martial Arts",ONE vs ONE - BEIN SPORTS AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?
+#EXTINF:-1 tvg-id="ONE vs ONE - ONE FIGHT - AQ" tvg-name="ONE vs ONE - ONE FIGHT - AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ONE%20vs%20ONE.jpg" group-title="[S3] Mixed Martial Arts",ONE vs ONE - ONE FIGHT - AQ
+https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="ONE vs ONE - ONE PPV - AQ" tvg-name="ONE vs ONE - ONE PPV - AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ONE%20vs%20ONE.jpg" group-title="[S3] Mixed Martial Arts",ONE vs ONE - ONE PPV - AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
+#EXTINF:-1 tvg-id="NFL(American football)" tvg-name="Bears - Packers - Link 1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football",Bears - Packers - Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+#EXTINF:-1 tvg-id="NFL(American football)" tvg-name="Broncos - Bills - Link 1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football",Broncos - Bills - Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
 #EXTINF:-1 tvg-id="NFL(American football)" tvg-name="Chicago Bears - Green Bay Packers - SK LIVE" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football",Chicago Bears - Green Bay Packers - SK LIVE
 https://file.genoads.com/ch1.m3u8
 #EXTINF:-1 tvg-id="NFL(American football)" tvg-name="Denver Broncos - Buffalo Bills - SK LIVE" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football",Denver Broncos - Buffalo Bills - SK LIVE
 https://file.genoads.com/ch1.m3u8
+#EXTINF:-1 tvg-id="NFL(American football)" tvg-name="Seahawks - Rams - Link 1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football",Seahawks - Rams - Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
 #EXTINF:-1 tvg-id="NFL(American football)" tvg-name="Seattle Seahawks - Los Angeles Rams - SK LIVE" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football",Seattle Seahawks - Los Angeles Rams - SK LIVE
 https://file.genoads.com/ch1.m3u8
 #EXTINF:-1 tvg-id="NBA(Basketball)" tvg-name="Celtics - Heat - Link 1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball",Celtics - Heat - Link 1
@@ -2729,10 +2774,6 @@ https://admin.formaturamaxi.com.br/wwe.m3u8
 http://cricfy-tv.net/promo/cricfy-promo.m3u8
 #EXTINF:-1 tvg-id="Trans-Tasman Trophy(Cricket)" tvg-name="Australia - New Zealand - SK LIVE" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark" group-title="Cricket",Australia - New Zealand - SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="D3 T20 Trophy(Cricket)" tvg-name="D3 T20 - D3 T20 - FANCODE [IND]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10" group-title="Cricket",D3 T20 - D3 T20 - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-id="D3 Trophy T20, 2026(Cricket)" tvg-name="D3 T20 - D3 T20 - T SPORTS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10" group-title="Cricket",D3 T20 - D3 T20 - T SPORTS
 http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1 tvg-id="D3 Trophy T20, 2026(Cricket)" tvg-name="D3 T20 - D3 T20 - T SPORTS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10" group-title="Cricket",D3 T20 - D3 T20 - T SPORTS
@@ -2830,30 +2871,6 @@ http://cricfy-tv.net/promo/cricfy-promo.m3u8
 https://file.genoads.com/ch1.m3u8
 #EXTINF:-1 tvg-id="Big Bash League(Cricket)" tvg-name="Sydney Sixers - Brisbane Heat - SK LIVE" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket",Sydney Sixers - Brisbane Heat - SK LIVE
 https://file.genoads.com/ch1.m3u8
-#EXTINF:-1 tvg-id="AEW Dynamite(Live Events)" tvg-name="AEW - AEW - AEW TV AQ" tvg-logo="https://static.wixstatic.com/media/815952_5964d86934774f97a1a12b104c8b0a7a~mv2.png/v1/fill/w_146,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aewlogo24b.png" group-title="Live Events",AEW - AEW - AEW TV AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd
-#EXTINF:-1 tvg-id="AEW Dynamite(Live Events)" tvg-name="AEW - AEW - AEW TV HD" tvg-logo="https://static.wixstatic.com/media/815952_5964d86934774f97a1a12b104c8b0a7a~mv2.png/v1/fill/w_146,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aewlogo24b.png" group-title="Live Events",AEW - AEW - AEW TV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-http://193.47.62.50/hls/UUUU.m3u8
-#EXTINF:-1 tvg-id="AEW Dynamite(Live Events)" tvg-name="AEW - AEW - FOX SPORTS FHD" tvg-logo="https://static.wixstatic.com/media/815952_5964d86934774f97a1a12b104c8b0a7a~mv2.png/v1/fill/w_146,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aewlogo24b.png" group-title="Live Events",AEW - AEW - FOX SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
-https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
-#EXTINF:-1 tvg-id="AEW Dynamite(Live Events)" tvg-name="AEW - AEW - TSN SPORTS FHD" tvg-logo="https://static.wixstatic.com/media/815952_5964d86934774f97a1a12b104c8b0a7a~mv2.png/v1/fill/w_146,h_54,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/aewlogo24b.png" group-title="Live Events",AEW - AEW - TSN SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
 #EXTINF:-1 tvg-id="Premier League(Live Events)" tvg-name="Aston Villa - Leeds - CN SERVER HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events",Aston Villa - Leeds - CN SERVER HD
 https://live05.yefpwmc.app/live/33982309_tsc.m3u8
 #EXTINF:-1 tvg-id="Premier League(Live Events)" tvg-name="Aston Villa - Leeds - FAST SERVER HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events",Aston Villa - Leeds - FAST SERVER HD
@@ -2996,15 +3013,6 @@ https://live3979.zundrixmediapipeline.com/live/channel9.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 http://193.47.62.41/hls/POPOPOAAAQQ.m3u8
-#EXTINF:-1 tvg-id="Egyptian Premier League(Live Events)" tvg-name="Cleopatra FC - Al Ahly - CN SERVER HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events",Cleopatra FC - Al Ahly - CN SERVER HD
-https://live05.gdidnxi.app/live/16226575_tsc.m3u8
-#EXTINF:-1 tvg-id="Egyptian Premier League(Live Events)" tvg-name="Cleopatra FC - Al Ahly - GHD SPORTS - HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events",Cleopatra FC - Al Ahly - GHD SPORTS - HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-http://193.47.62.41/hls/MMMMA.m3u8
-#EXTINF:-1 tvg-id="Egyptian Premier League(Live Events)" tvg-name="Cleopatra FC - Al Ahly - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events",Cleopatra FC - Al Ahly - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel18.m3u8
 #EXTINF:-1 tvg-id="Premier League(Live Events)" tvg-name="Coventry - Chelsea - CN SERVER HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events",Coventry - Chelsea - CN SERVER HD
 https://live05.yefpwmc.app/live/07428422_tsc.m3u8
 #EXTINF:-1 tvg-id="Premier League(Live Events)" tvg-name="Coventry - Chelsea - FUBO SPORTS - FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events",Coventry - Chelsea - FUBO SPORTS - FHD
@@ -3337,10 +3345,6 @@ https://live05.yefpwmc.app/live/18812304_tsc.m3u8
 http://193.47.62.50/hls/IVVVAaaaa.m3u8
 #EXTINF:-1 tvg-id="Championship(Live Events)" tvg-name="Stoke - Wrexham - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events",Stoke - Wrexham - HD SERVER
 https://live3979.zundrixmediapipeline.com/live/channel23.m3u8
-#EXTINF:-1 tvg-id="Egyptian Premier League(Live Events)" tvg-name="Suez Petrojet - Modern Sport - CN SERVER HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events",Suez Petrojet - Modern Sport - CN SERVER HD
-https://live05.gdidnxi.app/live/08552895_tsc.m3u8
-#EXTINF:-1 tvg-id="Egyptian Premier League(Live Events)" tvg-name="Suez Petrojet - Modern Sport - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events",Suez Petrojet - Modern Sport - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel4.m3u8
 #EXTINF:-1 tvg-id="Premier League(Live Events)" tvg-name="Tottenham - Bournemouth - BeIN Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events",Tottenham - Bournemouth - BeIN Arabic HD
 https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
 #EXTINF:-1 tvg-id="Premier League(Live Events)" tvg-name="Tottenham - Bournemouth - CN SERVER HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events",Tottenham - Bournemouth - CN SERVER HD
@@ -3669,18 +3673,10 @@ http://193.47.62.41/hls/YYYYAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge2.candyshop.st/live3/box1/index.m3u8?st=YbNl9BIiGkruS86xq2BGyg&e=1798128008
 
-#EXTINF:-1 tvg-id="NBA" tvg-name="Sydney Kings vs Illawarra Hawks" tvg-logo="https://ondemand.st/img/cards/nbl/401875333.jpg?v=3nf" group-title="NBA",Sydney Kings vs Illawarra Hawks - Server 1
+#EXTINF:-1 tvg-id="SOCCER" tvg-name="Shabab Al-Ahli Dubai vs Al Wahda" tvg-logo="https://ondemand.st/img/cards/m/23f37aa7df37327d.jpg?v=3nf.t4l" group-title="SOCCER",Shabab Al-Ahli Dubai vs Al Wahda - Abu Dhabi Sports 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/c2ca1e9995.m3u8?ct=GhEyTFybInfnBVrZfYThng&e=1798197608
-#EXTINF:-1 tvg-id="NBA" tvg-name="Sydney Kings vs Illawarra Hawks" tvg-logo="https://ondemand.st/img/cards/nbl/401875333.jpg?v=3nf" group-title="NBA",Sydney Kings vs Illawarra Hawks - Server 1 SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nbl/2026-12-25/syd-hwk_540p/playlist.m3u8?tk=f54hzxU6xq1tu1m6CJZUrw&e=1798239007
-#EXTINF:-1 tvg-id="NBA" tvg-name="Sydney Kings vs Illawarra Hawks" tvg-logo="https://ondemand.st/img/cards/nbl/401875333.jpg?v=3nf" group-title="NBA",Sydney Kings vs Illawarra Hawks - Sportklub 1 Croatia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/c2ca1e9995.m3u8?ct=GhEyTFybInfnBVrZfYThng&e=1798197608
+https://messi.damitv.st/c/040eb25460.m3u8?ct=IYII718ivn-3iQ5SHY8oZA&e=1798216809
 
 #EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Los Angeles Lakers vs Philadelphia 76ers" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg",Los Angeles Lakers vs Philadelphia 76ers
 http://193.47.62.55/hls/CCCC.m3u8
@@ -3712,6 +3708,11 @@ http://193.47.62.41/hls/JUJUJUA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Al Minaa Basra vs Al Golan" tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg",Al Minaa Basra vs Al Golan
+http://193.47.62.55/hls/CCCCaA.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Manama Club vs Al Najma" tvg-logo="https://pbs.twimg.com/profile_images/1232688222217654272/AHuUVDkM.jpg",Manama Club vs Al Najma
 http://193.47.62.41/hls/NJNJNJA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -3719,6 +3720,11 @@ http://193.47.62.41/hls/NJNJNJA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Al Ittifaq vs Aali Club" tvg-logo="https://pbs.twimg.com/profile_images/1232688222217654272/AHuUVDkM.jpg",Al Ittifaq vs Aali Club
 http://193.47.62.41/hls/NJNJNJ.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Al Zawraa vs Al-Karma" tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg",Al Zawraa vs Al-Karma
+http://193.47.62.55/hls/CCCCa.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -3732,8 +3738,18 @@ http://193.47.62.41/hls/JUJUJUA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Ghaz Al Shamal vs Naft" tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg",Ghaz Al Shamal vs Naft
+http://193.47.62.55/hls/CCCCaA.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Cong An Ha Noi vs Bac Ninh" tvg-logo="https://pbs.twimg.com/profile_images/720539064781262848/q0CEFj5f_400x400.jpg",Cong An Ha Noi vs Bac Ninh
 http://193.47.62.41/hls/JUJUJU.m3u8
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Al Shorta vs Al Quwa Al Jawiya" tvg-logo="https://pbs.twimg.com/profile_images/1716133640545992704/MnvCbyFi.jpg",Al Shorta vs Al Quwa Al Jawiya
+http://193.47.62.55/hls/CCCCa.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
