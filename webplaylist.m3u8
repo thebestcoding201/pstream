@@ -2742,6 +2742,26 @@ http://cricfy-tv.net/promo/cricfy-promo.m3u8
 http://cricfy-tv.net/promo/cricfy-promo.m3u8
 #EXTINF:-1 tvg-id="Arizona Wildcats vs Duke Blue Devils - SM IPTV Live" tvg-name="Arizona Wildcats vs Duke Blue Devils - SM IPTV Live" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arizona%20Wildcats%20vs%20Duke%20Blue%20Devils.jpg" group-title="[S3] American football",Arizona Wildcats vs Duke Blue Devils - SM IPTV Live
 https://sportsbite.org/selfhost/cdn/s-00005335412de50ea77d.m3u8?cdn=1
+#EXTINF:-1 tvg-id="Boston Celtics vs Cleveland Cavaliers - HD SERVER" tvg-name="Boston Celtics vs Cleveland Cavaliers - HD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Celtics%20vs%20Cleveland%20Cavaliers.jpg" group-title="[S3] Basketball",Boston Celtics vs Cleveland Cavaliers - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
+#EXTINF:-1 tvg-id="Boston Celtics vs Cleveland Cavaliers - NBC SPORTS AQ" tvg-name="Boston Celtics vs Cleveland Cavaliers - NBC SPORTS AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Celtics%20vs%20Cleveland%20Cavaliers.jpg" group-title="[S3] Basketball",Boston Celtics vs Cleveland Cavaliers - NBC SPORTS AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
+#EXTINF:-1 tvg-id="Boston Celtics vs Cleveland Cavaliers - SKY SPORTS MIX DE AQ" tvg-name="Boston Celtics vs Cleveland Cavaliers - SKY SPORTS MIX DE AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Celtics%20vs%20Cleveland%20Cavaliers.jpg" group-title="[S3] Basketball",Boston Celtics vs Cleveland Cavaliers - SKY SPORTS MIX DE AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+#EXTINF:-1 tvg-id="Boston Celtics vs Cleveland Cavaliers - TSN SPORTS AQ" tvg-name="Boston Celtics vs Cleveland Cavaliers - TSN SPORTS AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Celtics%20vs%20Cleveland%20Cavaliers.jpg" group-title="[S3] Basketball",Boston Celtics vs Cleveland Cavaliers - TSN SPORTS AQ
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
 #EXTINF:-1 tvg-id="Toronto Raptors vs New Orleans Pelicans - HD SERVER" tvg-name="Toronto Raptors vs New Orleans Pelicans - HD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Toronto%20Raptors%20vs%20New%20Orleans%20Pelicans.jpg" group-title="[S3] Basketball",Toronto Raptors vs New Orleans Pelicans - HD SERVER
 https://live1080.nyxelledgepipeline.com/live/channel25.flv
 #EXTINF:-1 tvg-id="Toronto Raptors vs New Orleans Pelicans - SM IPTV Live" tvg-name="Toronto Raptors vs New Orleans Pelicans - SM IPTV Live" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Toronto%20Raptors%20vs%20New%20Orleans%20Pelicans.jpg" group-title="[S3] Basketball",Toronto Raptors vs New Orleans Pelicans - SM IPTV Live
@@ -2792,22 +2812,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 #EXTINF:-1 tvg-id="Florida Panthers vs Nashville Predators - SM IPTV Live" tvg-name="Florida Panthers vs Nashville Predators - SM IPTV Live" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Florida%20Panthers%20vs%20Nashville%20Predators.jpg" group-title="[S3] Hockey",Florida Panthers vs Nashville Predators - SM IPTV Live
 https://live-ng.kinescopecdn.net/490d93fe-ad25-4a99-8137-2253e90140e6/master.m3u8
-#EXTINF:-1 tvg-id="Slovakia U20 vs USA U20 - CT SPORTS CZ AQ" tvg-name="Slovakia U20 vs USA U20 - CT SPORTS CZ AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Slovakia%20U20%20vs%20USA%20U20.jpg" group-title="[S3] Hockey",Slovakia U20 vs USA U20 - CT SPORTS CZ AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd
-#EXTINF:-1 tvg-id="Slovakia U20 vs USA U20 - HD SERVER" tvg-name="Slovakia U20 vs USA U20 - HD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Slovakia%20U20%20vs%20USA%20U20.jpg" group-title="[S3] Hockey",Slovakia U20 vs USA U20 - HD SERVER
-https://chatgpt.hereisman.net/playlist/63542/load-playlist
-#EXTINF:-1 tvg-id="Slovakia U20 vs USA U20 - SD STREAM" tvg-name="Slovakia U20 vs USA U20 - SD STREAM" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Slovakia%20U20%20vs%20USA%20U20.jpg" group-title="[S3] Hockey",Slovakia U20 vs USA U20 - SD STREAM
-http://193.47.62.41/hls/DNNNA.m3u8
-#EXTINF:-1 tvg-id="Slovakia U20 vs USA U20 - TSN SPORTS - AQ" tvg-name="Slovakia U20 vs USA U20 - TSN SPORTS - AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Slovakia%20U20%20vs%20USA%20U20.jpg" group-title="[S3] Hockey",Slovakia U20 vs USA U20 - TSN SPORTS - AQ
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
 #EXTINF:-1 tvg-id="Washington Capitals vs Edmonton Oilers - PREMIER SPORTS AQ" tvg-name="Washington Capitals vs Edmonton Oilers - PREMIER SPORTS AQ" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Capitals%20vs%20Edmonton%20Oilers.jpg" group-title="[S3] Hockey",Washington Capitals vs Edmonton Oilers - PREMIER SPORTS AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2822,6 +2826,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 #EXTINF:-1 tvg-id="Winnipeg Jets vs San Jose Sharks - SM IPTV Live" tvg-name="Winnipeg Jets vs San Jose Sharks - SM IPTV Live" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Winnipeg%20Jets%20vs%20San%20Jose%20Sharks.jpg" group-title="[S3] Hockey",Winnipeg Jets vs San Jose Sharks - SM IPTV Live
 https://live-ng.kinescopecdn.net/001a3ba3-61a8-415f-b370-54165b4ae187/master.m3u8
+#EXTINF:-1 tvg-id="WWE RAW vs WWE RAW - SD STREAM BK" tvg-name="WWE RAW vs WWE RAW - SD STREAM BK" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20vs%20WWE%20RAW.jpg" group-title="[S3] WWE",WWE RAW vs WWE RAW - SD STREAM BK
+http://193.47.62.41/hls/KKKKf.m3u8
+#EXTINF:-1 tvg-id="WWE RAW vs WWE RAW - SM IPTV" tvg-name="WWE RAW vs WWE RAW - SM IPTV" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20vs%20WWE%20RAW.jpg" group-title="[S3] WWE",WWE RAW vs WWE RAW - SM IPTV
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8
 #EXTINF:-1 tvg-id="NFL(American football)" tvg-name="Detroit Lions - New York Giants - ESPN DEPORTES AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="American football",Detroit Lions - New York Giants - ESPN DEPORTES AQ
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4750,78 +4758,114 @@ https://sportsbite.org/selfhost/cdn/s-9b6d0c525592dbe76c1e.m3u8?cdn=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-8a7bc8401dfc29a04c12.m3u8?cdn=1
 
+#EXTINF:-1 tvg-id="cricket" tvg-name="Australia vs New Zealand" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/criclife/26122026AUSVSNZ3RDTESTY2026M/26122026AUSVSNZ3RDTESTY2026M-hero-v2-en.jpg" group-title="cricket",Australia vs New Zealand - Willow Cricket
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/c/1f31c3c89a.m3u8?ct=FNXW9Cmn-AmMIdWXwoJ5ag&e=1798506613
 #EXTINF:-1 tvg-id="cricket" tvg-name="Australia vs New Zealand" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/criclife/26122026AUSVSNZ3RDTESTY2026M/26122026AUSVSNZ3RDTESTY2026M-hero-v2-en.jpg" group-title="cricket",Australia vs New Zealand - Admin 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/kpores/055555415dsky1/playlist.m3u8?tk=tjNIEY3Wpo7uTcP_5ts87A&e=1798547413
+https://messi.damitv.st/kpores/055555415dsky1/playlist.m3u8?tk=pMYvRdm8vfPE2toegr1IOA&e=1798548013
+#EXTINF:-1 tvg-id="cricket" tvg-name="South Africa vs England" tvg-logo="https://mena-img-cdn-lb.aws.playco.com/criclife/26122026SAVSENG2NDTESTY2026M/26122026SAVSENG2NDTESTY2026M-hero-v2-en.jpg" group-title="cricket",South Africa vs England - Willow Cricket
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/c/1f31c3c89a.m3u8?ct=FNXW9Cmn-AmMIdWXwoJ5ag&e=1798506613
 #EXTINF:-1 tvg-id="NFL" tvg-name="Arizona Wildcats vs Duke Blue Devils" tvg-logo="https://ondemand.st/img/cards/college-football/401915453.jpg?v=nf2nf" group-title="NFL",Arizona Wildcats vs Duke Blue Devils - Server 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/cfb/2026-12-28/duke-ariz/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/cfb/2026-12-28/duke-ariz/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NFL" tvg-name="Arizona Wildcats vs Duke Blue Devils" tvg-logo="https://ondemand.st/img/cards/college-football/401915453.jpg?v=nf2nf" group-title="NFL",Arizona Wildcats vs Duke Blue Devils - Server 1 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/cfb/2026-12-28/duke-ariz_540p/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/cfb/2026-12-28/duke-ariz_540p/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
+#EXTINF:-1 tvg-id="NFL" tvg-name="Arizona Wildcats vs Duke Blue Devils" tvg-logo="https://ondemand.st/img/cards/college-football/401915453.jpg?v=nf2nf" group-title="NFL",Arizona Wildcats vs Duke Blue Devils - CW PIX 11 USA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/c/1e47d226e8.m3u8?ct=FNXW9Cmn-AmMIdWXwoJ5ag&e=1798506613
 #EXTINF:-1 tvg-id="NBA" tvg-name="Ole Miss Rebels vs Jackson State Tigers" tvg-logo="https://ondemand.st/img/cards/mens-college-basketball/401921041.jpg?v=3nf" group-title="NBA",Ole Miss Rebels vs Jackson State Tigers - Server 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/jkst-miss/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/jkst-miss/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NBA" tvg-name="Ole Miss Rebels vs Jackson State Tigers" tvg-logo="https://ondemand.st/img/cards/mens-college-basketball/401921041.jpg?v=3nf" group-title="NBA",Ole Miss Rebels vs Jackson State Tigers - Server 1 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/jkst-miss_540p/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/jkst-miss_540p/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NBA" tvg-name="Kentucky Wildcats vs Gardner-Webb Runnin' Bulldogs" tvg-logo="https://ondemand.st/img/cards/mens-college-basketball/401911400.jpg?v=3nf" group-title="NBA",Kentucky Wildcats vs Gardner-Webb Runnin' Bulldogs - Server 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/gweb-uk/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/gweb-uk/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NBA" tvg-name="Kentucky Wildcats vs Gardner-Webb Runnin' Bulldogs" tvg-logo="https://ondemand.st/img/cards/mens-college-basketball/401911400.jpg?v=3nf" group-title="NBA",Kentucky Wildcats vs Gardner-Webb Runnin' Bulldogs - Server 1 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/gweb-uk_540p/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/gweb-uk_540p/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
+#EXTINF:-1 tvg-id="NBA" tvg-name="Texas Tech Red Raiders vs Mississippi Valley State Delta Devils" tvg-logo="https://ondemand.st/img/cards/mens-college-basketball/401921138.jpg?v=3nf" group-title="NBA",Texas Tech Red Raiders vs Mississippi Valley State Delta Devils - Server 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/mvsu-ttu/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
+#EXTINF:-1 tvg-id="NBA" tvg-name="Texas Tech Red Raiders vs Mississippi Valley State Delta Devils" tvg-logo="https://ondemand.st/img/cards/mens-college-basketball/401921138.jpg?v=3nf" group-title="NBA",Texas Tech Red Raiders vs Mississippi Valley State Delta Devils - Server 1 SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/live-hls/channel/cbb/2026-12-28/mvsu-ttu_540p/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
+#EXTINF:-1 tvg-id="NBA" tvg-name="Toronto Raptors vs New Orleans Pelicans" tvg-logo="https://ondemand.st/img/cards/nba/401910207.jpg?v=ghst2nf" group-title="NBA",Toronto Raptors vs New Orleans Pelicans - Server 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/live-hls/channel/nba/2026-12-28/no-tor/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
+#EXTINF:-1 tvg-id="NBA" tvg-name="Toronto Raptors vs New Orleans Pelicans" tvg-logo="https://ondemand.st/img/cards/nba/401910207.jpg?v=ghst2nf" group-title="NBA",Toronto Raptors vs New Orleans Pelicans - Server 1 SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/live-hls/channel/nba/2026-12-28/no-tor_540p/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
+#EXTINF:-1 tvg-id="NBA" tvg-name="Toronto Raptors vs New Orleans Pelicans" tvg-logo="https://ondemand.st/img/cards/nba/401910207.jpg?v=ghst2nf" group-title="NBA",Toronto Raptors vs New Orleans Pelicans - Server 2 SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/live-hls/channel/nba/2026-12-28/no-tor/away_540p/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
+#EXTINF:-1 tvg-id="NBA" tvg-name="Toronto Raptors vs New Orleans Pelicans" tvg-logo="https://ondemand.st/img/cards/nba/401910207.jpg?v=ghst2nf" group-title="NBA",Toronto Raptors vs New Orleans Pelicans - Away
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/live-hls/channel/nba/2026-12-28/no-tor/away/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
+#EXTINF:-1 tvg-id="FIGHTING" tvg-name="WWE NXT #870" tvg-logo="https://ondemand.st/posters/wwe-nxt.jpg" group-title="FIGHTING",WWE NXT #870 - CW PIX 11 USA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/c/1e47d226e8.m3u8?ct=FNXW9Cmn-AmMIdWXwoJ5ag&e=1798506613
 #EXTINF:-1 tvg-id="NHL" tvg-name="Buffalo Sabres vs Detroit Red Wings" tvg-logo="https://ondemand.st/img/cards/nhl/401893013.jpg?v=spl2nf" group-title="NHL",Buffalo Sabres vs Detroit Red Wings - Server 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/det-buf/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/det-buf/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NHL" tvg-name="Buffalo Sabres vs Detroit Red Wings" tvg-logo="https://ondemand.st/img/cards/nhl/401893013.jpg?v=spl2nf" group-title="NHL",Buffalo Sabres vs Detroit Red Wings - Server 1 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/det-buf_540p/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/det-buf_540p/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NHL" tvg-name="Florida Panthers vs Nashville Predators" tvg-logo="https://ondemand.st/img/cards/nhl/401893014.jpg?v=spl2nf" group-title="NHL",Florida Panthers vs Nashville Predators - Server 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/nsh-fla/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/nsh-fla/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NHL" tvg-name="Florida Panthers vs Nashville Predators" tvg-logo="https://ondemand.st/img/cards/nhl/401893014.jpg?v=spl2nf" group-title="NHL",Florida Panthers vs Nashville Predators - Server 1 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/nsh-fla_540p/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/nsh-fla_540p/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NHL" tvg-name="Washington Capitals vs Edmonton Oilers" tvg-logo="https://ondemand.st/img/cards/nhl/401893015.jpg?v=spl2nf" group-title="NHL",Washington Capitals vs Edmonton Oilers - Server 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/edm-wsh/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/edm-wsh/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NHL" tvg-name="Washington Capitals vs Edmonton Oilers" tvg-logo="https://ondemand.st/img/cards/nhl/401893015.jpg?v=spl2nf" group-title="NHL",Washington Capitals vs Edmonton Oilers - Server 1 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/edm-wsh_540p/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/edm-wsh_540p/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NHL" tvg-name="Carolina Hurricanes vs Tampa Bay Lightning" tvg-logo="https://ondemand.st/img/cards/nhl/401893016.jpg?v=spl2nf" group-title="NHL",Carolina Hurricanes vs Tampa Bay Lightning - Server 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/tb-car/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/tb-car/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NHL" tvg-name="Carolina Hurricanes vs Tampa Bay Lightning" tvg-logo="https://ondemand.st/img/cards/nhl/401893016.jpg?v=spl2nf" group-title="NHL",Carolina Hurricanes vs Tampa Bay Lightning - Server 1 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/tb-car_540p/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/tb-car_540p/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NHL" tvg-name="Winnipeg Jets vs San Jose Sharks" tvg-logo="https://ondemand.st/img/cards/nhl/401893017.jpg?v=spl2nf" group-title="NHL",Winnipeg Jets vs San Jose Sharks - Server 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/sj-wpg/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/sj-wpg/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 #EXTINF:-1 tvg-id="NHL" tvg-name="Winnipeg Jets vs San Jose Sharks" tvg-logo="https://ondemand.st/img/cards/nhl/401893017.jpg?v=spl2nf" group-title="NHL",Winnipeg Jets vs San Jose Sharks - Server 1 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/sj-wpg_540p/playlist.m3u8?tk=0T3AZvK0NL27khvejenT3g&e=1798547411
-#EXTINF:-1 tvg-id="NHL" tvg-name="Winnipeg Jets vs San Jose Sharks" tvg-logo="https://ondemand.st/img/cards/nhl/401893017.jpg?v=spl2nf" group-title="NHL",Winnipeg Jets vs San Jose Sharks - NBC Sports California
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/351b9e9a45.m3u8?ct=RP2mhasN3-EQ3bXDgpIIzw&e=1798506013
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-28/sj-wpg_540p/playlist.m3u8?tk=UXAZ2cZkn1Oh9aE35ajEng&e=1798548011
 
 #EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Detroit Lions vs New York Giants --- CH 3" tvg-logo="https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_400x400.jpg",Detroit Lions vs New York Giants --- CH 3
 https://live-ng.kinescopecdn.net/284117b9-a0e1-48a5-a4fa-6f592579c89a/master.m3u8
