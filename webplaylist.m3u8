@@ -161,7 +161,7 @@ https://admin2.formaturamaxi.com.br/f1alt.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/
 https://admin2.formaturamaxi.com.br/flo.m3u8
 
-#EXTINF:-1 tvg-id="other" tvg-name="دارت قهرمانی جهان (PDC)" tvg-logo="https://live.asset.aparatsport.ir/b123e113afea84195b323d2377c215b2/preview/aparatsport10_small.jpg?89959" group-title="Aparat Sport Live",دارت قهرمانی جهان (PDC)
+#EXTINF:-1 tvg-id="other" tvg-name="دارت قهرمانی جهان (PDC)" tvg-logo="https://live.asset.aparatsport.ir/b123e113afea84195b323d2377c215b2/preview/aparatsport10_small.jpg?70091" group-title="Aparat Sport Live",دارت قهرمانی جهان (PDC)
 https://www.aparatsport.ir/adele/getAparatManifest/PVI6a0bd4029C95/master.m3u8
 
 #EXTINF:-1 tvg-id="als-iqsyriac" tvg-name="أربيل - الحشد" tvg-logo="https://alivescore.online/wp-content/uploads/2026/12/8254.webp" group-title="SOCCER - ARABIC",أربيل - الحشد
@@ -2628,70 +2628,6 @@ http://proxpanel.live:80/Quay/Quay/287246
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="caribtvjsports.jm" tvg-name="Carib TVJ_Sports_Network" tvg-logo="https://logo.m3uassets.com/tvjsportsnetwork.png" group-title="TSN",Carib TVJ_Sports_Network
 http://proxpanel.live:80/Quay/Quay/303782
 
-#EXTINF:-1 tvg-id="Aston Villa vs Liverpool - FUBO SPORTS ALT" tvg-name="Aston Villa vs Liverpool - FUBO SPORTS ALT" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="[S3] Football",Aston Villa vs Liverpool - FUBO SPORTS ALT
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="Aston Villa vs Liverpool - FUBO SPORTS FHD" tvg-name="Aston Villa vs Liverpool - FUBO SPORTS FHD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="[S3] Football",Aston Villa vs Liverpool - FUBO SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
-#EXTINF:-1 tvg-id="Aston Villa vs Liverpool - MYCO FHD" tvg-name="Aston Villa vs Liverpool - MYCO FHD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="[S3] Football",Aston Villa vs Liverpool - MYCO FHD
-https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8
-#EXTINF:-1 tvg-id="Aston Villa vs Liverpool - PSN SPORTS HD" tvg-name="Aston Villa vs Liverpool - PSN SPORTS HD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="[S3] Football",Aston Villa vs Liverpool - PSN SPORTS HD
-https://hdl3.zrcpv.com/c3ba7447685741368796b79f3c809eb0/%2BpiplQveUpV2x8kuM49ts9hjQhrkVLaevBxkYKTxBYgQYXyGnfPPVJ3CzQDeB4K4T3flr%2FQaRL3PqmmnfzXuQ5hC9wA3Gn1Oo9EcF0EIatY%3D.m3u8
-#EXTINF:-1 tvg-id="Aston Villa vs Liverpool - SD SERVER" tvg-name="Aston Villa vs Liverpool - SD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="[S3] Football",Aston Villa vs Liverpool - SD SERVER
-http://193.47.62.50/hls/UUUUDD.m3u8
-#EXTINF:-1 tvg-id="Aston Villa vs Liverpool - SKY PREMIER LEAGUE (2)" tvg-name="Aston Villa vs Liverpool - SKY PREMIER LEAGUE (2)" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="[S3] Football",Aston Villa vs Liverpool - SKY PREMIER LEAGUE (2)
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8
-#EXTINF:-1 tvg-id="Aston Villa vs Liverpool - USA NETWORK HD" tvg-name="Aston Villa vs Liverpool - USA NETWORK HD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="[S3] Football",Aston Villa vs Liverpool - USA NETWORK HD
-https://chatgpt.hereisman.net/playlist/63703/load-playlist-multi
-#EXTINF:-1 tvg-id="Dundee Utd vs Celtic - beIN ENGLISH FHD" tvg-name="Dundee Utd vs Celtic - beIN ENGLISH FHD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dundee%20Utd%20vs%20Celtic.jpg" group-title="[S3] Football",Dundee Utd vs Celtic - beIN ENGLISH FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-id="Dundee Utd vs Celtic - PREMIER SPORTS FHD" tvg-name="Dundee Utd vs Celtic - PREMIER SPORTS FHD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dundee%20Utd%20vs%20Celtic.jpg" group-title="[S3] Football",Dundee Utd vs Celtic - PREMIER SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-id="Dundee Utd vs Celtic - SD SERVER" tvg-name="Dundee Utd vs Celtic - SD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dundee%20Utd%20vs%20Celtic.jpg" group-title="[S3] Football",Dundee Utd vs Celtic - SD SERVER
-http://193.47.62.55/hls/GGGGA.m3u8
-#EXTINF:-1 tvg-id="Dundee Utd vs Celtic - SportDigital FussBall" tvg-name="Dundee Utd vs Celtic - SportDigital FussBall" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dundee%20Utd%20vs%20Celtic.jpg" group-title="[S3] Football",Dundee Utd vs Celtic - SportDigital FussBall
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-id="Estoril vs Alverca - HD SERVER" tvg-name="Estoril vs Alverca - HD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Estoril%20vs%20Alverca.jpg" group-title="[S3] Football",Estoril vs Alverca - HD SERVER
-https://play.lacrima2000.com/live/2c6a21117ada0cd9.m3u8
-#EXTINF:-1 tvg-id="Estoril vs Alverca - SD SERVER" tvg-name="Estoril vs Alverca - SD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Estoril%20vs%20Alverca.jpg" group-title="[S3] Football",Estoril vs Alverca - SD SERVER
-http://193.47.62.41/hls/ooooA.m3u8
-#EXTINF:-1 tvg-id="Ipswich vs Chelsea - FUBO SPORTS FHD" tvg-name="Ipswich vs Chelsea - FUBO SPORTS FHD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20vs%20Chelsea.jpg" group-title="[S3] Football",Ipswich vs Chelsea - FUBO SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=88276cdc89f2c4905d92e2d3d56daa16:022ba2a0798a747a746999b0420382eb
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd
-#EXTINF:-1 tvg-id="Ipswich vs Chelsea - HD SERVER" tvg-name="Ipswich vs Chelsea - HD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20vs%20Chelsea.jpg" group-title="[S3] Football",Ipswich vs Chelsea - HD SERVER
-https://hdl3.zrcpv.com/c3ba7447685741368796b79f3c809eb0/%2BpiplQveUpV2x8kuM49ts9hjQhrkVLaevBxkYKTxBYgQYXyGnfPPVJ3CzQDeB4K4T3flr%2FQaRL3PqmmnfzXuQ5hC9wA3Gn1Oo9EcF0EIatY%3D.m3u8
-#EXTINF:-1 tvg-id="Ipswich vs Chelsea - PEACOCK HD" tvg-name="Ipswich vs Chelsea - PEACOCK HD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20vs%20Chelsea.jpg" group-title="[S3] Football",Ipswich vs Chelsea - PEACOCK HD
-https://chatgpt.hereisman.net/playlist/63702/load-playlist-multi
-#EXTINF:-1 tvg-id="Ipswich vs Chelsea - SD SERVER" tvg-name="Ipswich vs Chelsea - SD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20vs%20Chelsea.jpg" group-title="[S3] Football",Ipswich vs Chelsea - SD SERVER
-http://193.47.62.59/hls/UUUUDDD.m3u8
-#EXTINF:-1 tvg-id="Ipswich vs Chelsea - SKY SPORTS FHD" tvg-name="Ipswich vs Chelsea - SKY SPORTS FHD" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20vs%20Chelsea.jpg" group-title="[S3] Football",Ipswich vs Chelsea - SKY SPORTS FHD
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8
-#EXTINF:-1 tvg-id="Rangers vs Dundee - HD SERVER" tvg-name="Rangers vs Dundee - HD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rangers%20vs%20Dundee.jpg" group-title="[S3] Football",Rangers vs Dundee - HD SERVER
-https://play.lacrima2000.com/live/a45559c72e61e031.m3u8
-#EXTINF:-1 tvg-id="Rangers vs Dundee - SD SERVER" tvg-name="Rangers vs Dundee - SD SERVER" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rangers%20vs%20Dundee.jpg" group-title="[S3] Football",Rangers vs Dundee - SD SERVER
-http://193.47.62.59/hls/GGGG.m3u8
 #EXTINF:-1 tvg-id="Premier League(Football)" tvg-name="Aston Villa - Liverpool - Link 1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",Aston Villa - Liverpool - Link 1
 http://cricfy-tv.net/promo/cricfy-promo.m3u8
 #EXTINF:-1 tvg-id="Premier League(Football)" tvg-name="Aston Villa - Liverpool FC - FUBO SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Premier League",Aston Villa - Liverpool FC - FUBO SPORTS AQ
@@ -5509,54 +5445,30 @@ https://sportsbite.org/selfhost/cdn/s-501166a719942c3d80ba.m3u8?cdn=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://sportsbite.org/selfhost/cdn/s-0f05b4ebcb4b2c535299.m3u8?cdn=1
 
-#EXTINF:-1 tvg-id="SOCCER" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://ondemand.st/img/cards/eng.1/401879194.jpg?v=grn2nf" group-title="SOCCER",Aston Villa vs Liverpool - Server 1 SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/pl/2026-12-30/avl-liv_540p/playlist.m3u8?tk=ey7JqL-gUTS_2u38CVtdLQ&e=1798713610
-#EXTINF:-1 tvg-id="SOCCER" tvg-name="Aston Villa vs Liverpool" tvg-logo="https://ondemand.st/img/cards/eng.1/401879194.jpg?v=grn2nf" group-title="SOCCER",Aston Villa vs Liverpool - Sky Sport 6 NZ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/ddf48bc5e1.m3u8?ct=fXQIZm9orhfIvCTA8nJxYw&e=1798672211
-#EXTINF:-1 tvg-id="SOCCER" tvg-name="Ipswich Town vs Chelsea" tvg-logo="https://ondemand.st/img/cards/eng.1/401879189.jpg?v=grn2nf" group-title="SOCCER",Ipswich Town vs Chelsea - Server 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/kpores/055555415dsky7/playlist.m3u8?tk=q7V5rLXnRItnW3c-wweplg&e=1798713611
-#EXTINF:-1 tvg-id="SOCCER" tvg-name="Ipswich Town vs Chelsea" tvg-logo="https://ondemand.st/img/cards/eng.1/401879189.jpg?v=grn2nf" group-title="SOCCER",Ipswich Town vs Chelsea - Server 1 SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/pl/2026-12-30/ips-che_540p/playlist.m3u8?tk=ey7JqL-gUTS_2u38CVtdLQ&e=1798713610
-#EXTINF:-1 tvg-id="SOCCER" tvg-name="Ipswich Town vs Chelsea" tvg-logo="https://ondemand.st/img/cards/eng.1/401879189.jpg?v=grn2nf" group-title="SOCCER",Ipswich Town vs Chelsea - Admin 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/kpores/055555415dsky7/playlist.m3u8?tk=q7V5rLXnRItnW3c-wweplg&e=1798713611
-#EXTINF:-1 tvg-id="NBA" tvg-name="Paris vs Crvena Zvezda" tvg-logo="https://ondemand.st/img/chlogos/el4-E2026-200.jpg" group-title="NBA",Paris vs Crvena Zvezda - Arena 1 Premium Serbia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://ondemand.st/
-https://ondemand.st/c/9b87bf6a59.m3u8?ct=fXQIZm9orhfIvCTA8nJxYw&e=1798672211
-#EXTINF:-1 tvg-id="NBA" tvg-name="DePaul vs Seton Hall" tvg-logo="https://ondemand.st/img/cards/m/5f07af108fe1b019.jpg?v=3nf.t4l" group-title="NBA",DePaul vs Seton Hall - truTV USA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/71e77efd3b.m3u8?ct=fXQIZm9orhfIvCTA8nJxYw&e=1798672211
 #EXTINF:-1 tvg-id="NFL" tvg-name="Kentucky Wildcats vs Penn State Nittany Lions" tvg-logo="https://ondemand.st/img/cards/college-football/401874428.jpg?v=nf2nf" group-title="NFL",Kentucky Wildcats vs Penn State Nittany Lions - Server 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/psu-uk/playlist.m3u8?tk=ey7JqL-gUTS_2u38CVtdLQ&e=1798713610
+https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/psu-uk/playlist.m3u8?tk=5TWcqatnSy1luxeQOiIAgg&e=1798714210
 #EXTINF:-1 tvg-id="NFL" tvg-name="Kentucky Wildcats vs Penn State Nittany Lions" tvg-logo="https://ondemand.st/img/cards/college-football/401874428.jpg?v=nf2nf" group-title="NFL",Kentucky Wildcats vs Penn State Nittany Lions - Server 1 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/psu-uk_540p/playlist.m3u8?tk=ey7JqL-gUTS_2u38CVtdLQ&e=1798713610
+https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/psu-uk_540p/playlist.m3u8?tk=5TWcqatnSy1luxeQOiIAgg&e=1798714210
 #EXTINF:-1 tvg-id="NHL" tvg-name="New York Islanders vs Washington Capitals" tvg-logo="https://ondemand.st/img/cards/nhl/401893030.jpg?v=spl2nf" group-title="NHL",New York Islanders vs Washington Capitals - Server 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-30/wsh-nyi/playlist.m3u8?tk=ey7JqL-gUTS_2u38CVtdLQ&e=1798713610
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-30/wsh-nyi/playlist.m3u8?tk=5TWcqatnSy1luxeQOiIAgg&e=1798714210
 #EXTINF:-1 tvg-id="NHL" tvg-name="New York Islanders vs Washington Capitals" tvg-logo="https://ondemand.st/img/cards/nhl/401893030.jpg?v=spl2nf" group-title="NHL",New York Islanders vs Washington Capitals - Server 1 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/nhl/2026-12-30/wsh-nyi_540p/playlist.m3u8?tk=ey7JqL-gUTS_2u38CVtdLQ&e=1798713610
+https://messi.damitv.st/live-hls/channel/nhl/2026-12-30/wsh-nyi_540p/playlist.m3u8?tk=5TWcqatnSy1luxeQOiIAgg&e=1798714210
 #EXTINF:-1 tvg-id="NHL" tvg-name="New York Islanders vs Washington Capitals" tvg-logo="https://ondemand.st/img/cards/nhl/401893030.jpg?v=spl2nf" group-title="NHL",New York Islanders vs Washington Capitals - Monumental Sports Network
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/8853be9c63.m3u8?ct=fXQIZm9orhfIvCTA8nJxYw&e=1798672211
+https://messi.damitv.st/c/8853be9c63.m3u8?ct=qc_kwfBDDBoMX50uOw39kA&e=1798672811
+#EXTINF:-1 tvg-id="NBA" tvg-name="DePaul vs Seton Hall" tvg-logo="https://ondemand.st/img/cards/m/5f07af108fe1b019.jpg?v=3nf.t4l" group-title="NBA",DePaul vs Seton Hall - truTV USA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/c/71e77efd3b.m3u8?ct=qc_kwfBDDBoMX50uOw39kA&e=1798672811
 
 #EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Aston Villa vs Liverpool --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg",Aston Villa vs Liverpool --- CH 2
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558729_gqzm.m3u8?auth_key=1798669509-0-0-a25a58c209c21d375ddf2a67cf090bf2&token=9f352316cd034eac&device=4&platform=rrty
