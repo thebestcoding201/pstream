@@ -161,10 +161,12 @@ https://admin2.formaturamaxi.com.br/f1alt.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/
 https://admin2.formaturamaxi.com.br/flo.m3u8
 
-#EXTINF:-1 tvg-id="other" tvg-name="لیگ حرفه‌ای امارات: الجزیره - بنی یاس" tvg-logo="https://live.cdn.asset.aparatsport.ir/b123e113afea84195b323d2377c215b2/preview/aparatsport9_small.jpg?50618" group-title="Aparat Sport Live",لیگ حرفه‌ای امارات: الجزیره - بنی یاس
+#EXTINF:-1 tvg-id="other" tvg-name="لیگ حرفه‌ای امارات: الجزیره - بنی یاس" tvg-logo="https://live.asset.aparatsport.ir/b123e113afea84195b323d2377c215b2/preview/aparatsport9_small.jpg?53054" group-title="Aparat Sport Live",لیگ حرفه‌ای امارات: الجزیره - بنی یاس
 https://www.aparatsport.ir/adele/getAparatManifest/N1N10400220086E/master.m3u8
-#EXTINF:-1 tvg-id="other" tvg-name="رده‌بندی تنیس Six Kings Slam عربستان: آلکاراز - زورف" tvg-logo="https://live.cdn.asset.aparatsport.ir/b123e113afea84195b323d2377c215b2/preview/aparatsport8_small.jpg?86535" group-title="Aparat Sport Live",رده‌بندی تنیس Six Kings Slam عربستان: آلکاراز - زورف
+#EXTINF:-1 tvg-id="other" tvg-name="رده‌بندی تنیس Six Kings Slam عربستان: آلکاراز - زورف" tvg-logo="https://live.asset.aparatsport.ir/b123e113afea84195b323d2377c215b2/preview/aparatsport8_small.jpg?57339" group-title="Aparat Sport Live",رده‌بندی تنیس Six Kings Slam عربستان: آلکاراز - زورف
 https://www.aparatsport.ir/adele/getAparatManifest/SiL268a6D4C3690/master.m3u8
+#EXTINF:-1 tvg-id="other" tvg-name="بسکتبال یورولیگ: آنادولو افس - بارسلونا" tvg-logo="https://live.asset.aparatsport.ir/b123e113afea84195b323d2377c215b2/preview/AparatSport.NBA_small.jpg?48982" group-title="Aparat Sport Live",بسکتبال یورولیگ: آنادولو افس - بارسلونا
+https://www.aparatsport.ir/adele/getAparatManifest/dyn26fc11D54EA7/master.m3u8
 
 #EXTINF:-1 tvg-id="als-iqsyriac" tvg-name="أربيل - الحشد" tvg-logo="https://alivescore.online/wp-content/uploads/2026/12/8254.webp" group-title="SOCCER - ARABIC",أربيل - الحشد
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -4689,22 +4691,26 @@ http://193.47.62.41/hls/6IIIAA.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/JJ777AA.m3u8
 
+#EXTINF:-1 tvg-id="cricket" tvg-name="South Africa Women vs India Women" tvg-logo="https://ondemand.st/img/chlogos/cricdl-7f046dd7b357-nf.jpg?v=1798574414" group-title="cricket",South Africa Women vs India Women - Willow Cricket
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/c/1f31c3c89a.m3u8?ct=xUmJAStQ46KRMK49bqDUQw&e=1798653311
 #EXTINF:-1 tvg-id="cricket" tvg-name="South Africa Women vs India Women" tvg-logo="https://ondemand.st/img/chlogos/cricdl-7f046dd7b357-nf.jpg?v=1798574414" group-title="cricket",South Africa Women vs India Women - Sky Sports Cricket UK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/9bec686fd0.m3u8?ct=B0o3YGQ51A7s8lnjqwiKdg&e=1798652411
+https://messi.damitv.st/c/9bec686fd0.m3u8?ct=xUmJAStQ46KRMK49bqDUQw&e=1798653311
+#EXTINF:-1 tvg-id="NBA" tvg-name="Michigan vs Toledo" tvg-logo="https://ondemand.st/img/cards/m/3c75fd4a54fc2480.jpg?v=3nf.t4l" group-title="NBA",Michigan vs Toledo - BTN USA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/c/4c830cb083.m3u8?ct=xUmJAStQ46KRMK49bqDUQw&e=1798653311
 #EXTINF:-1 tvg-id="NFL" tvg-name="Auburn Tigers vs Louisville Cardinals" tvg-logo="https://ondemand.st/img/cards/college-football/401874427.jpg?v=nf2nf" group-title="NFL",Auburn Tigers vs Louisville Cardinals - Server 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/lou-aub/playlist.m3u8?tk=2PN4XT1lxbJuPdLttEu1_g&e=1798693810
+https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/lou-aub/playlist.m3u8?tk=ePKqK4TJmZ00khybtfz5tA&e=1798694710
 #EXTINF:-1 tvg-id="NFL" tvg-name="Auburn Tigers vs Louisville Cardinals" tvg-logo="https://ondemand.st/img/cards/college-football/401874427.jpg?v=nf2nf" group-title="NFL",Auburn Tigers vs Louisville Cardinals - Server 1 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/lou-aub_540p/playlist.m3u8?tk=2PN4XT1lxbJuPdLttEu1_g&e=1798693810
-#EXTINF:-1 tvg-id="NFL" tvg-name="Auburn Tigers vs Louisville Cardinals" tvg-logo="https://ondemand.st/img/cards/college-football/401874427.jpg?v=nf2nf" group-title="NFL",Auburn Tigers vs Louisville Cardinals - TSN3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/a3b8955efe.m3u8?ct=B0o3YGQ51A7s8lnjqwiKdg&e=1798652411
+https://messi.damitv.st/live-hls/channel/cfb/2026-12-30/lou-aub_540p/playlist.m3u8?tk=ePKqK4TJmZ00khybtfz5tA&e=1798694710
 
 #EXTINF:-1 group-title="SD-FEED-NA" tvg-name="Darts PDC World Championship" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg",Darts PDC World Championship
 http://193.47.62.47/hls/F7777.m3u8
